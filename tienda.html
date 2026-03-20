@@ -1,0 +1,1637 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tienda - EnfermerArt</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Inter:wght@400;600;700&family=Outfit:wght@500;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/main.css">
+</head>
+
+<body>
+    <div id="header-placeholder"></div>
+
+    <main class="section">
+        <div class="container">
+            <h1 class="text-center" style="margin-bottom: 2rem;">Nuestra <span class="text-secondary">Colección</span>
+            </h1>
+
+            <!-- Static Filters (Visual Only for now) -->
+            <div class="flex justify-center" style="margin-bottom: 2rem; gap: 1rem; flex-wrap: wrap;">
+                <button class="btn btn-sm btn-outline active filter-btn" data-filter="all">Todos</button>
+                <button class="btn btn-sm btn-outline filter-btn" data-filter="gorros">Gorros</button>
+                <button class="btn btn-sm btn-outline filter-btn" data-filter="papeleria">Papelería</button>
+                <button class="btn btn-sm btn-outline filter-btn" data-filter="pines">Pines</button>
+            </div>
+
+            <!-- Products Grid - HARDCODED -->
+            <div class="grid" style="grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 2rem;">
+
+                <!-- PAPELERÃA -->
+                <div class="card product-card" data-category="papeleria">
+                    <div style="height: 300px; overflow: hidden; position: relative;">
+                        <img src="images/lapicero_hueso_1.JPG" alt="Set Huesos"
+                            style="width: 100%; height: 100%; object-fit: cover;">
+                        <span
+                            style="position: absolute; top: 10px; right: 10px; background: white; padding: 5px 10px; border-radius: 20px; font-weight: bold; font-size: 0.8rem; box-shadow: var(--shadow-sm);">Popular</span>
+                    </div>
+                    <div style="padding: 1.5rem;">
+                        <h4>Set de 5 Lapiceros Hueso</h4>
+                        <p style="color: var(--color-text-light); font-size: 0.9rem; margin-bottom: 1rem;">Pack x 5
+                            unidades. Tinta negra.</p>
+                        <div class="flex justify-between items-center">
+                            <span
+                                style="font-weight: 800; font-size: 1.2rem; color: var(--color-primary);">$20.000</span>
+                            <button class="btn btn-primary add-to-cart-btn" data-id="prod_hueso_set"
+                                data-name="Set Lapiceros Hueso" data-price="20000">Añadir</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card product-card" data-category="papeleria">
+                    <div style="height: 300px; overflow: hidden; position: relative;">
+                        <img src="images/lapicero_jeringa_1.png" alt="Lapicero Jeringa"
+                            style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                    <div style="padding: 1.5rem;">
+                        <h4>Lapicero Jeringa</h4>
+                        <p style="color: var(--color-text-light); font-size: 0.9rem; margin-bottom: 1rem;">Diseño
+                            divertido. Tinta azul.</p>
+                        <div class="flex justify-between items-center">
+                            <span
+                                style="font-weight: 800; font-size: 1.2rem; color: var(--color-primary);">$7.000</span>
+                            <button class="btn btn-primary add-to-cart-btn" data-id="prod_jeringa_uni"
+                                data-name="Lapicero Jeringa" data-price="7000">Añadir</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- GORROS (Muestra significativa) -->
+                <!-- GDE001 -->
+                <div class="card product-card" data-category="gorros">
+                    <div style="height: 300px; overflow: hidden; position: relative;">
+                        <img src="images/GDE001.jpg" alt="Gorro GDE001"
+                            style="width: 100%; height: 100%; object-fit: cover;"
+                            onerror="this.src='https://via.placeholder.com/300?text=Agotado'">
+                    </div>
+                    <div style="padding: 1.5rem;">
+                        <h4>Gorro Quirúrgico #001</h4>
+                        <p style="color: var(--color-text-light); font-size: 0.9rem; margin-bottom: 1rem;">Diseño
+                            exclusivo, tela antifluidos.</p>
+                        <div class="flex justify-between items-center">
+                            <span
+                                style="font-weight: 800; font-size: 1.2rem; color: var(--color-primary);">$25.000</span>
+                            <button class="btn btn-primary add-to-cart-btn" data-id="prod_gorro_001"
+                                data-name="Gorro GDE001" data-price="25000">Añadir</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- GDE002 -->
+                <div class="card product-card" data-category="gorros">
+                    <div style="height: 300px; overflow: hidden; position: relative;">
+                        <img src="images/GDE002.jpg" alt="Gorro GDE002"
+                            style="width: 100%; height: 100%; object-fit: cover;"
+                            onerror="this.src='https://via.placeholder.com/300?text=Agotado'">
+                    </div>
+                    <div style="padding: 1.5rem;">
+                        <h4>Gorro Quirúrgico #002</h4>
+                        <p style="color: var(--color-text-light); font-size: 0.9rem; margin-bottom: 1rem;">Comodidad y
+                            estilo.</p>
+                        <div class="flex justify-between items-center">
+                            <span
+                                style="font-weight: 800; font-size: 1.2rem; color: var(--color-primary);">$25.000</span>
+                            <button class="btn btn-primary add-to-cart-btn" data-id="prod_gorro_002"
+                                data-name="Gorro GDE002" data-price="25000">Añadir</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- GDE003 -->
+                <div class="card product-card" data-category="gorros">
+                    <div style="height: 300px; overflow: hidden; position: relative;">
+                        <img src="images/GDE003.jpg" alt="Gorro GDE003"
+                            style="width: 100%; height: 100%; object-fit: cover;"
+                            onerror="this.src='https://via.placeholder.com/300?text=Agotado'">
+                    </div>
+                    <div style="padding: 1.5rem;">
+                        <h4>Gorro Quirúrgico #003</h4>
+                        <p style="color: var(--color-text-light); font-size: 0.9rem; margin-bottom: 1rem;">Ajuste
+                            perfecto.</p>
+                        <div class="flex justify-between items-center">
+                            <span
+                                style="font-weight: 800; font-size: 1.2rem; color: var(--color-primary);">$25.000</span>
+                            <button class="btn btn-primary add-to-cart-btn" data-id="prod_gorro_003"
+                                data-name="Gorro GDE003" data-price="25000">Añadir</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- GDE004 -->
+                <div class="card product-card" data-category="gorros">
+                    <div style="height: 300px; overflow: hidden; position: relative;">
+                        <img src="images/GDE004.jpg" alt="Gorro GDE004"
+                            style="width: 100%; height: 100%; object-fit: cover;"
+                            onerror="this.src='https://via.placeholder.com/300?text=Agotado'">
+                    </div>
+                    <div style="padding: 1.5rem;">
+                        <h4>Gorro Quirúrgico #004</h4>
+                        <p style="color: var(--color-text-light); font-size: 0.9rem; margin-bottom: 1rem;">Calidad
+                            superior.</p>
+                        <div class="flex justify-between items-center">
+                            <span
+                                style="font-weight: 800; font-size: 1.2rem; color: var(--color-primary);">$25.000</span>
+                            <button class="btn btn-primary add-to-cart-btn" data-id="prod_gorro_004"
+                                data-name="Gorro GDE004" data-price="25000">Añadir</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- GDE005 -->
+                <div class="card product-card" data-category="gorros">
+                    <div style="height: 300px; overflow: hidden; position: relative;">
+                        <img src="images/GDE005.jpg" alt="Gorro GDE005"
+                            style="width: 100%; height: 100%; object-fit: cover;"
+                            onerror="this.src='https://via.placeholder.com/300?text=Agotado'">
+                    </div>
+                    <div style="padding: 1.5rem;">
+                        <h4>Gorro Quirúrgico #005</h4>
+                        <p style="color: var(--color-text-light); font-size: 0.9rem; margin-bottom: 1rem;">Estilo
+                            único.
+                        </p>
+                        <div class="flex justify-between items-center">
+                            <span
+                                style="font-weight: 800; font-size: 1.2rem; color: var(--color-primary);">$25.000</span>
+                            <button class="btn btn-primary add-to-cart-btn" data-id="prod_gorro_005"
+                                data-name="Gorro GDE005" data-price="25000">Añadir</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- GDE006 -->
+                <div class="card product-card" data-category="gorros">
+                    <div style="height: 300px; overflow: hidden; position: relative;">
+                        <img src="images/GDE006.jpg" alt="Gorro GDE006"
+                            style="width: 100%; height: 100%; object-fit: cover;"
+                            onerror="this.src='https://via.placeholder.com/300?text=Agotado'">
+                    </div>
+                    <div style="padding: 1.5rem;">
+                        <h4>Gorro Quirúrgico #006</h4>
+                        <p style="color: var(--color-text-light); font-size: 0.9rem; margin-bottom: 1rem;">Tela
+                            resistente.</p>
+                        <div class="flex justify-between items-center">
+                            <span
+                                style="font-weight: 800; font-size: 1.2rem; color: var(--color-primary);">$25.000</span>
+                            <button class="btn btn-primary add-to-cart-btn" data-id="prod_gorro_006"
+                                data-name="Gorro GDE006" data-price="25000">Añadir</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- GDE010 -->
+                <div class="card product-card" data-category="gorros">
+                    <div style="height: 300px; overflow: hidden; position: relative;">
+                        <img src="images/GDE010.jpg" alt="Gorro GDE010"
+                            style="width: 100%; height: 100%; object-fit: cover;"
+                            onerror="this.src='https://via.placeholder.com/300?text=Agotado'">
+                    </div>
+                    <div style="padding: 1.5rem;">
+                        <h4>Gorro Quirúrgico #010</h4>
+                        <p style="color: var(--color-text-light); font-size: 0.9rem; margin-bottom: 1rem;">Diseño
+                            moderno.</p>
+                        <div class="flex justify-between items-center">
+                            <span
+                                style="font-weight: 800; font-size: 1.2rem; color: var(--color-primary);">$25.000</span>
+                            <button class="btn btn-primary add-to-cart-btn" data-id="prod_gorro_010"
+                                data-name="Gorro GDE010" data-price="25000">Añadir</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- GDE015 -->
+                <div class="card product-card" data-category="gorros">
+                    <div style="height: 300px; overflow: hidden; position: relative;">
+                        <img src="images/GDE015.jpg" alt="Gorro GDE015"
+                            style="width: 100%; height: 100%; object-fit: cover;"
+                            onerror="this.src='https://via.placeholder.com/300?text=Agotado'">
+                    </div>
+                    <div style="padding: 1.5rem;">
+                        <h4>Gorro Quirúrgico #015</h4>
+                        <p style="color: var(--color-text-light); font-size: 0.9rem; margin-bottom: 1rem;">Ideal para
+                            profesionales.</p>
+                        <div class="flex justify-between items-center">
+                            <span
+                                style="font-weight: 800; font-size: 1.2rem; color: var(--color-primary);">$25.000</span>
+                            <button class="btn btn-primary add-to-cart-btn" data-id="prod_gorro_015"
+                                data-name="Gorro GDE015" data-price="25000">Añadir</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card product-card" data-category="gorros">
+                    <div style="height: 300px; overflow: hidden; position: relative;"><img src="images/GDE016.jpg"
+                            alt="Gorro GDE016" style="width: 100%; height: 100%; object-fit: cover;"
+                            onerror="this.src='https://via.placeholder.com/300?text=Agotado'"></div>
+                    <div style="padding: 1.5rem;">
+                        <h4>Gorro Quirúrgico #016</h4>
+                        <p style="color: var(--color-text-light); font-size: 0.9rem; margin-bottom: 1rem;">Diseño
+                            exclusivo.</p>
+                        <div class="flex justify-between items-center"><span
+                                style="font-weight: 800; font-size: 1.2rem; color: var(--color-primary);">$25.000</span><button
+                                class="btn btn-primary add-to-cart-btn" data-id="prod_gorro_016"
+                                data-name="Gorro GDE016" data-price="25000">Añadir</button></div>
+                    </div>
+                </div>
+                <div class="card product-card" data-category="gorros">
+                    <div style="height: 300px; overflow: hidden; position: relative;"><img src="images/GDE017.jpg"
+                            alt="Gorro GDE017" style="width: 100%; height: 100%; object-fit: cover;"
+                            onerror="this.src='https://via.placeholder.com/300?text=Agotado'"></div>
+                    <div style="padding: 1.5rem;">
+                        <h4>Gorro Quirúrgico #017</h4>
+                        <p style="color: var(--color-text-light); font-size: 0.9rem; margin-bottom: 1rem;">Diseño
+                            exclusivo.</p>
+                        <div class="flex justify-between items-center"><span
+                                style="font-weight: 800; font-size: 1.2rem; color: var(--color-primary);">$25.000</span><button
+                                class="btn btn-primary add-to-cart-btn" data-id="prod_gorro_017"
+                                data-name="Gorro GDE017" data-price="25000">Añadir</button></div>
+                    </div>
+                </div>
+                <div class="card product-card" data-category="gorros">
+                    <div style="height: 300px; overflow: hidden; position: relative;"><img src="images/GDE018.jpg"
+                            alt="Gorro GDE018" style="width: 100%; height: 100%; object-fit: cover;"
+                            onerror="this.src='https://via.placeholder.com/300?text=Agotado'"></div>
+                    <div style="padding: 1.5rem;">
+                        <h4>Gorro Quirúrgico #018</h4>
+                        <p style="color: var(--color-text-light); font-size: 0.9rem; margin-bottom: 1rem;">Diseño
+                            exclusivo.</p>
+                        <div class="flex justify-between items-center"><span
+                                style="font-weight: 800; font-size: 1.2rem; color: var(--color-primary);">$25.000</span><button
+                                class="btn btn-primary add-to-cart-btn" data-id="prod_gorro_018"
+                                data-name="Gorro GDE018" data-price="25000">Añadir</button></div>
+                    </div>
+                </div>
+                <div class="card product-card" data-category="gorros">
+                    <div style="height: 300px; overflow: hidden; position: relative;"><img src="images/GDE019.jpg"
+                            alt="Gorro GDE019" style="width: 100%; height: 100%; object-fit: cover;"
+                            onerror="this.src='https://via.placeholder.com/300?text=Agotado'"></div>
+                    <div style="padding: 1.5rem;">
+                        <h4>Gorro Quirúrgico #019</h4>
+                        <p style="color: var(--color-text-light); font-size: 0.9rem; margin-bottom: 1rem;">Diseño
+                            exclusivo.</p>
+                        <div class="flex justify-between items-center"><span
+                                style="font-weight: 800; font-size: 1.2rem; color: var(--color-primary);">$25.000</span><button
+                                class="btn btn-primary add-to-cart-btn" data-id="prod_gorro_019"
+                                data-name="Gorro GDE019" data-price="25000">Añadir</button></div>
+                    </div>
+                </div>
+                <div class="card product-card" data-category="gorros">
+                    <div style="height: 300px; overflow: hidden; position: relative;"><img src="images/GDE020.jpg"
+                            alt="Gorro GDE020" style="width: 100%; height: 100%; object-fit: cover;"
+                            onerror="this.src='https://via.placeholder.com/300?text=Agotado'"></div>
+                    <div style="padding: 1.5rem;">
+                        <h4>Gorro Quirúrgico #020</h4>
+                        <p style="color: var(--color-text-light); font-size: 0.9rem; margin-bottom: 1rem;">Diseño
+                            exclusivo.</p>
+                        <div class="flex justify-between items-center"><span
+                                style="font-weight: 800; font-size: 1.2rem; color: var(--color-primary);">$25.000</span><button
+                                class="btn btn-primary add-to-cart-btn" data-id="prod_gorro_020"
+                                data-name="Gorro GDE020" data-price="25000">Añadir</button></div>
+                    </div>
+                </div>
+                <div class="card product-card" data-category="gorros">
+                    <div style="height: 300px; overflow: hidden; position: relative;"><img src="images/GDE021.jpg"
+                            alt="Gorro GDE021" style="width: 100%; height: 100%; object-fit: cover;"
+                            onerror="this.src='https://via.placeholder.com/300?text=Agotado'"></div>
+                    <div style="padding: 1.5rem;">
+                        <h4>Gorro Quirúrgico #021</h4>
+                        <p style="color: var(--color-text-light); font-size: 0.9rem; margin-bottom: 1rem;">Diseño
+                            exclusivo.</p>
+                        <div class="flex justify-between items-center"><span
+                                style="font-weight: 800; font-size: 1.2rem; color: var(--color-primary);">$25.000</span><button
+                                class="btn btn-primary add-to-cart-btn" data-id="prod_gorro_021"
+                                data-name="Gorro GDE021" data-price="25000">Añadir</button></div>
+                    </div>
+                </div>
+                <div class="card product-card" data-category="gorros">
+                    <div style="height: 300px; overflow: hidden; position: relative;"><img src="images/GDE022.jpg"
+                            alt="Gorro GDE022" style="width: 100%; height: 100%; object-fit: cover;"
+                            onerror="this.src='https://via.placeholder.com/300?text=Agotado'"></div>
+                    <div style="padding: 1.5rem;">
+                        <h4>Gorro Quirúrgico #022</h4>
+                        <p style="color: var(--color-text-light); font-size: 0.9rem; margin-bottom: 1rem;">Diseño
+                            exclusivo.</p>
+                        <div class="flex justify-between items-center"><span
+                                style="font-weight: 800; font-size: 1.2rem; color: var(--color-primary);">$25.000</span><button
+                                class="btn btn-primary add-to-cart-btn" data-id="prod_gorro_022"
+                                data-name="Gorro GDE022" data-price="25000">Añadir</button></div>
+                    </div>
+                </div>
+                <div class="card product-card" data-category="gorros">
+                    <div style="height: 300px; overflow: hidden; position: relative;"><img src="images/GDE023.jpg"
+                            alt="Gorro GDE023" style="width: 100%; height: 100%; object-fit: cover;"
+                            onerror="this.src='https://via.placeholder.com/300?text=Agotado'"></div>
+                    <div style="padding: 1.5rem;">
+                        <h4>Gorro Quirúrgico #023</h4>
+                        <p style="color: var(--color-text-light); font-size: 0.9rem; margin-bottom: 1rem;">Diseño
+                            exclusivo.</p>
+                        <div class="flex justify-between items-center"><span
+                                style="font-weight: 800; font-size: 1.2rem; color: var(--color-primary);">$25.000</span><button
+                                class="btn btn-primary add-to-cart-btn" data-id="prod_gorro_023"
+                                data-name="Gorro GDE023" data-price="25000">Añadir</button></div>
+                    </div>
+                </div>
+                <div class="card product-card" data-category="gorros">
+                    <div style="height: 300px; overflow: hidden; position: relative;"><img src="images/GDE024.jpg"
+                            alt="Gorro GDE024" style="width: 100%; height: 100%; object-fit: cover;"
+                            onerror="this.src='https://via.placeholder.com/300?text=Agotado'"></div>
+                    <div style="padding: 1.5rem;">
+                        <h4>Gorro Quirúrgico #024</h4>
+                        <p style="color: var(--color-text-light); font-size: 0.9rem; margin-bottom: 1rem;">Diseño
+                            exclusivo.</p>
+                        <div class="flex justify-between items-center"><span
+                                style="font-weight: 800; font-size: 1.2rem; color: var(--color-primary);">$25.000</span><button
+                                class="btn btn-primary add-to-cart-btn" data-id="prod_gorro_024"
+                                data-name="Gorro GDE024" data-price="25000">Añadir</button></div>
+                    </div>
+                </div>
+                <div class="card product-card" data-category="gorros">
+                    <div style="height: 300px; overflow: hidden; position: relative;"><img src="images/GDE025.jpg"
+                            alt="Gorro GDE025" style="width: 100%; height: 100%; object-fit: cover;"
+                            onerror="this.src='https://via.placeholder.com/300?text=Agotado'"></div>
+                    <div style="padding: 1.5rem;">
+                        <h4>Gorro Quirúrgico #025</h4>
+                        <p style="color: var(--color-text-light); font-size: 0.9rem; margin-bottom: 1rem;">Diseño
+                            exclusivo.</p>
+                        <div class="flex justify-between items-center"><span
+                                style="font-weight: 800; font-size: 1.2rem; color: var(--color-primary);">$25.000</span><button
+                                class="btn btn-primary add-to-cart-btn" data-id="prod_gorro_025"
+                                data-name="Gorro GDE025" data-price="25000">Añadir</button></div>
+                    </div>
+                </div>
+                <div class="card product-card" data-category="gorros">
+                    <div style="height: 300px; overflow: hidden; position: relative;"><img src="images/GDE026.jpg"
+                            alt="Gorro GDE026" style="width: 100%; height: 100%; object-fit: cover;"
+                            onerror="this.src='https://via.placeholder.com/300?text=Agotado'"></div>
+                    <div style="padding: 1.5rem;">
+                        <h4>Gorro Quirúrgico #026</h4>
+                        <p style="color: var(--color-text-light); font-size: 0.9rem; margin-bottom: 1rem;">Diseño
+                            exclusivo.</p>
+                        <div class="flex justify-between items-center"><span
+                                style="font-weight: 800; font-size: 1.2rem; color: var(--color-primary);">$25.000</span><button
+                                class="btn btn-primary add-to-cart-btn" data-id="prod_gorro_026"
+                                data-name="Gorro GDE026" data-price="25000">Añadir</button></div>
+                    </div>
+                </div>
+                <div class="card product-card" data-category="gorros">
+                    <div style="height: 300px; overflow: hidden; position: relative;"><img src="images/GDE027.jpg"
+                            alt="Gorro GDE027" style="width: 100%; height: 100%; object-fit: cover;"
+                            onerror="this.src='https://via.placeholder.com/300?text=Agotado'"></div>
+                    <div style="padding: 1.5rem;">
+                        <h4>Gorro Quirúrgico #027</h4>
+                        <p style="color: var(--color-text-light); font-size: 0.9rem; margin-bottom: 1rem;">Diseño
+                            exclusivo.</p>
+                        <div class="flex justify-between items-center"><span
+                                style="font-weight: 800; font-size: 1.2rem; color: var(--color-primary);">$25.000</span><button
+                                class="btn btn-primary add-to-cart-btn" data-id="prod_gorro_027"
+                                data-name="Gorro GDE027" data-price="25000">Añadir</button></div>
+                    </div>
+                </div>
+                <div class="card product-card" data-category="gorros">
+                    <div style="height: 300px; overflow: hidden; position: relative;"><img src="images/GDE028.jpg"
+                            alt="Gorro GDE028" style="width: 100%; height: 100%; object-fit: cover;"
+                            onerror="this.src='https://via.placeholder.com/300?text=Agotado'"></div>
+                    <div style="padding: 1.5rem;">
+                        <h4>Gorro Quirúrgico #028</h4>
+                        <p style="color: var(--color-text-light); font-size: 0.9rem; margin-bottom: 1rem;">Diseño
+                            exclusivo.</p>
+                        <div class="flex justify-between items-center"><span
+                                style="font-weight: 800; font-size: 1.2rem; color: var(--color-primary);">$25.000</span><button
+                                class="btn btn-primary add-to-cart-btn" data-id="prod_gorro_028"
+                                data-name="Gorro GDE028" data-price="25000">Añadir</button></div>
+                    </div>
+                </div>
+                <div class="card product-card" data-category="gorros">
+                    <div style="height: 300px; overflow: hidden; position: relative;"><img src="images/GDE029.jpg"
+                            alt="Gorro GDE029" style="width: 100%; height: 100%; object-fit: cover;"
+                            onerror="this.src='https://via.placeholder.com/300?text=Agotado'"></div>
+                    <div style="padding: 1.5rem;">
+                        <h4>Gorro Quirúrgico #029</h4>
+                        <p style="color: var(--color-text-light); font-size: 0.9rem; margin-bottom: 1rem;">Diseño
+                            exclusivo.</p>
+                        <div class="flex justify-between items-center"><span
+                                style="font-weight: 800; font-size: 1.2rem; color: var(--color-primary);">$25.000</span><button
+                                class="btn btn-primary add-to-cart-btn" data-id="prod_gorro_029"
+                                data-name="Gorro GDE029" data-price="25000">Añadir</button></div>
+                    </div>
+                </div>
+                <div class="card product-card" data-category="gorros">
+                    <div style="height: 300px; overflow: hidden; position: relative;"><img src="images/GDE030.jpg"
+                            alt="Gorro GDE030" style="width: 100%; height: 100%; object-fit: cover;"
+                            onerror="this.src='https://via.placeholder.com/300?text=Agotado'"></div>
+                    <div style="padding: 1.5rem;">
+                        <h4>Gorro Quirúrgico #030</h4>
+                        <p style="color: var(--color-text-light); font-size: 0.9rem; margin-bottom: 1rem;">Diseño
+                            exclusivo.</p>
+                        <div class="flex justify-between items-center"><span
+                                style="font-weight: 800; font-size: 1.2rem; color: var(--color-primary);">$25.000</span><button
+                                class="btn btn-primary add-to-cart-btn" data-id="prod_gorro_030"
+                                data-name="Gorro GDE030" data-price="25000">Añadir</button></div>
+                    </div>
+                </div>
+                <div class="card product-card" data-category="gorros">
+                    <div style="height: 300px; overflow: hidden; position: relative;"><img src="images/GDE031.jpg"
+                            alt="Gorro GDE031" style="width: 100%; height: 100%; object-fit: cover;"
+                            onerror="this.src='https://via.placeholder.com/300?text=Agotado'"></div>
+                    <div style="padding: 1.5rem;">
+                        <h4>Gorro Quirúrgico #031</h4>
+                        <p style="color: var(--color-text-light); font-size: 0.9rem; margin-bottom: 1rem;">Diseño
+                            exclusivo.</p>
+                        <div class="flex justify-between items-center"><span
+                                style="font-weight: 800; font-size: 1.2rem; color: var(--color-primary);">$25.000</span><button
+                                class="btn btn-primary add-to-cart-btn" data-id="prod_gorro_031"
+                                data-name="Gorro GDE031" data-price="25000">Añadir</button></div>
+                    </div>
+                </div>
+                <div class="card product-card" data-category="gorros">
+                    <div style="height: 300px; overflow: hidden; position: relative;"><img src="images/GDE032.jpg"
+                            alt="Gorro GDE032" style="width: 100%; height: 100%; object-fit: cover;"
+                            onerror="this.src='https://via.placeholder.com/300?text=Agotado'"></div>
+                    <div style="padding: 1.5rem;">
+                        <h4>Gorro Quirúrgico #032</h4>
+                        <p style="color: var(--color-text-light); font-size: 0.9rem; margin-bottom: 1rem;">Diseño
+                            exclusivo.</p>
+                        <div class="flex justify-between items-center"><span
+                                style="font-weight: 800; font-size: 1.2rem; color: var(--color-primary);">$25.000</span><button
+                                class="btn btn-primary add-to-cart-btn" data-id="prod_gorro_032"
+                                data-name="Gorro GDE032" data-price="25000">Añadir</button></div>
+                    </div>
+                </div>
+                <div class="card product-card" data-category="gorros">
+                    <div style="height: 300px; overflow: hidden; position: relative;"><img src="images/GDE033.jpg"
+                            alt="Gorro GDE033" style="width: 100%; height: 100%; object-fit: cover;"
+                            onerror="this.src='https://via.placeholder.com/300?text=Agotado'"></div>
+                    <div style="padding: 1.5rem;">
+                        <h4>Gorro Quirúrgico #033</h4>
+                        <p style="color: var(--color-text-light); font-size: 0.9rem; margin-bottom: 1rem;">Diseño
+                            exclusivo.</p>
+                        <div class="flex justify-between items-center"><span
+                                style="font-weight: 800; font-size: 1.2rem; color: var(--color-primary);">$25.000</span><button
+                                class="btn btn-primary add-to-cart-btn" data-id="prod_gorro_033"
+                                data-name="Gorro GDE033" data-price="25000">Añadir</button></div>
+                    </div>
+                </div>
+                <div class="card product-card" data-category="gorros">
+                    <div style="height: 300px; overflow: hidden; position: relative;"><img src="images/GDE034.jpg"
+                            alt="Gorro GDE034" style="width: 100%; height: 100%; object-fit: cover;"
+                            onerror="this.src='https://via.placeholder.com/300?text=Agotado'"></div>
+                    <div style="padding: 1.5rem;">
+                        <h4>Gorro Quirúrgico #034</h4>
+                        <p style="color: var(--color-text-light); font-size: 0.9rem; margin-bottom: 1rem;">Diseño
+                            exclusivo.</p>
+                        <div class="flex justify-between items-center"><span
+                                style="font-weight: 800; font-size: 1.2rem; color: var(--color-primary);">$25.000</span><button
+                                class="btn btn-primary add-to-cart-btn" data-id="prod_gorro_034"
+                                data-name="Gorro GDE034" data-price="25000">Añadir</button></div>
+                    </div>
+                </div>
+                <div class="card product-card" data-category="gorros">
+                    <div style="height: 300px; overflow: hidden; position: relative;"><img src="images/GDE035.jpg"
+                            alt="Gorro GDE035" style="width: 100%; height: 100%; object-fit: cover;"
+                            onerror="this.src='https://via.placeholder.com/300?text=Agotado'"></div>
+                    <div style="padding: 1.5rem;">
+                        <h4>Gorro Quirúrgico #035</h4>
+                        <p style="color: var(--color-text-light); font-size: 0.9rem; margin-bottom: 1rem;">Diseño
+                            exclusivo.</p>
+                        <div class="flex justify-between items-center"><span
+                                style="font-weight: 800; font-size: 1.2rem; color: var(--color-primary);">$25.000</span><button
+                                class="btn btn-primary add-to-cart-btn" data-id="prod_gorro_035"
+                                data-name="Gorro GDE035" data-price="25000">Añadir</button></div>
+                    </div>
+                </div>
+                <div class="card product-card" data-category="gorros">
+                    <div style="height: 300px; overflow: hidden; position: relative;"><img src="images/GDE036.jpg"
+                            alt="Gorro GDE036" style="width: 100%; height: 100%; object-fit: cover;"
+                            onerror="this.src='https://via.placeholder.com/300?text=Agotado'"></div>
+                    <div style="padding: 1.5rem;">
+                        <h4>Gorro Quirúrgico #036</h4>
+                        <p style="color: var(--color-text-light); font-size: 0.9rem; margin-bottom: 1rem;">Diseño
+                            exclusivo.</p>
+                        <div class="flex justify-between items-center"><span
+                                style="font-weight: 800; font-size: 1.2rem; color: var(--color-primary);">$25.000</span><button
+                                class="btn btn-primary add-to-cart-btn" data-id="prod_gorro_036"
+                                data-name="Gorro GDE036" data-price="25000">Añadir</button></div>
+                    </div>
+                </div>
+                <div class="card product-card" data-category="gorros">
+                    <div style="height: 300px; overflow: hidden; position: relative;"><img src="images/GDE037.jpg"
+                            alt="Gorro GDE037" style="width: 100%; height: 100%; object-fit: cover;"
+                            onerror="this.src='https://via.placeholder.com/300?text=Agotado'"></div>
+                    <div style="padding: 1.5rem;">
+                        <h4>Gorro Quirúrgico #037</h4>
+                        <p style="color: var(--color-text-light); font-size: 0.9rem; margin-bottom: 1rem;">Diseño
+                            exclusivo.</p>
+                        <div class="flex justify-between items-center"><span
+                                style="font-weight: 800; font-size: 1.2rem; color: var(--color-primary);">$25.000</span><button
+                                class="btn btn-primary add-to-cart-btn" data-id="prod_gorro_037"
+                                data-name="Gorro GDE037" data-price="25000">Añadir</button></div>
+                    </div>
+                </div>
+                <div class="card product-card" data-category="gorros">
+                    <div style="height: 300px; overflow: hidden; position: relative;"><img src="images/GDE038.jpg"
+                            alt="Gorro GDE038" style="width: 100%; height: 100%; object-fit: cover;"
+                            onerror="this.src='https://via.placeholder.com/300?text=Agotado'"></div>
+                    <div style="padding: 1.5rem;">
+                        <h4>Gorro Quirúrgico #038</h4>
+                        <p style="color: var(--color-text-light); font-size: 0.9rem; margin-bottom: 1rem;">Diseño
+                            exclusivo.</p>
+                        <div class="flex justify-between items-center"><span
+                                style="font-weight: 800; font-size: 1.2rem; color: var(--color-primary);">$25.000</span><button
+                                class="btn btn-primary add-to-cart-btn" data-id="prod_gorro_038"
+                                data-name="Gorro GDE038" data-price="25000">Añadir</button></div>
+                    </div>
+                </div>
+                <div class="card product-card" data-category="gorros">
+                    <div style="height: 300px; overflow: hidden; position: relative;"><img src="images/GDE039.jpg"
+                            alt="Gorro GDE039" style="width: 100%; height: 100%; object-fit: cover;"
+                            onerror="this.src='https://via.placeholder.com/300?text=Agotado'"></div>
+                    <div style="padding: 1.5rem;">
+                        <h4>Gorro Quirúrgico #039</h4>
+                        <p style="color: var(--color-text-light); font-size: 0.9rem; margin-bottom: 1rem;">Diseño
+                            exclusivo.</p>
+                        <div class="flex justify-between items-center"><span
+                                style="font-weight: 800; font-size: 1.2rem; color: var(--color-primary);">$25.000</span><button
+                                class="btn btn-primary add-to-cart-btn" data-id="prod_gorro_039"
+                                data-name="Gorro GDE039" data-price="25000">Añadir</button></div>
+                    </div>
+                </div>
+                <div class="card product-card" data-category="gorros">
+                    <div style="height: 300px; overflow: hidden; position: relative;"><img src="images/GDE040.jpg"
+                            alt="Gorro GDE040" style="width: 100%; height: 100%; object-fit: cover;"
+                            onerror="this.src='https://via.placeholder.com/300?text=Agotado'"></div>
+                    <div style="padding: 1.5rem;">
+                        <h4>Gorro Quirúrgico #040</h4>
+                        <p style="color: var(--color-text-light); font-size: 0.9rem; margin-bottom: 1rem;">Diseño
+                            exclusivo.</p>
+                        <div class="flex justify-between items-center"><span
+                                style="font-weight: 800; font-size: 1.2rem; color: var(--color-primary);">$25.000</span><button
+                                class="btn btn-primary add-to-cart-btn" data-id="prod_gorro_040"
+                                data-name="Gorro GDE040" data-price="25000">Añadir</button></div>
+                    </div>
+                </div>
+                <div class="card product-card" data-category="gorros">
+                    <div style="height: 300px; overflow: hidden; position: relative;"><img src="images/GDE041.jpg"
+                            alt="Gorro GDE041" style="width: 100%; height: 100%; object-fit: cover;"
+                            onerror="this.src='https://via.placeholder.com/300?text=Agotado'"></div>
+                    <div style="padding: 1.5rem;">
+                        <h4>Gorro Quirúrgico #041</h4>
+                        <p style="color: var(--color-text-light); font-size: 0.9rem; margin-bottom: 1rem;">Diseño
+                            exclusivo.</p>
+                        <div class="flex justify-between items-center"><span
+                                style="font-weight: 800; font-size: 1.2rem; color: var(--color-primary);">$25.000</span><button
+                                class="btn btn-primary add-to-cart-btn" data-id="prod_gorro_041"
+                                data-name="Gorro GDE041" data-price="25000">Añadir</button></div>
+                    </div>
+                </div>
+                <div class="card product-card" data-category="gorros">
+                    <div style="height: 300px; overflow: hidden; position: relative;"><img src="images/GDE042.jpg"
+                            alt="Gorro GDE042" style="width: 100%; height: 100%; object-fit: cover;"
+                            onerror="this.src='https://via.placeholder.com/300?text=Agotado'"></div>
+                    <div style="padding: 1.5rem;">
+                        <h4>Gorro Quirúrgico #042</h4>
+                        <p style="color: var(--color-text-light); font-size: 0.9rem; margin-bottom: 1rem;">Diseño
+                            exclusivo.</p>
+                        <div class="flex justify-between items-center"><span
+                                style="font-weight: 800; font-size: 1.2rem; color: var(--color-primary);">$25.000</span><button
+                                class="btn btn-primary add-to-cart-btn" data-id="prod_gorro_042"
+                                data-name="Gorro GDE042" data-price="25000">Añadir</button></div>
+                    </div>
+                </div>
+                <div class="card product-card" data-category="gorros">
+                    <div style="height: 300px; overflow: hidden; position: relative;"><img src="images/GDE043.jpg"
+                            alt="Gorro GDE043" style="width: 100%; height: 100%; object-fit: cover;"
+                            onerror="this.src='https://via.placeholder.com/300?text=Agotado'"></div>
+                    <div style="padding: 1.5rem;">
+                        <h4>Gorro Quirúrgico #043</h4>
+                        <p style="color: var(--color-text-light); font-size: 0.9rem; margin-bottom: 1rem;">Diseño
+                            exclusivo.</p>
+                        <div class="flex justify-between items-center"><span
+                                style="font-weight: 800; font-size: 1.2rem; color: var(--color-primary);">$25.000</span><button
+                                class="btn btn-primary add-to-cart-btn" data-id="prod_gorro_043"
+                                data-name="Gorro GDE043" data-price="25000">Añadir</button></div>
+                    </div>
+                </div>
+                <div class="card product-card" data-category="gorros">
+                    <div style="height: 300px; overflow: hidden; position: relative;"><img src="images/GDE044.jpg"
+                            alt="Gorro GDE044" style="width: 100%; height: 100%; object-fit: cover;"
+                            onerror="this.src='https://via.placeholder.com/300?text=Agotado'"></div>
+                    <div style="padding: 1.5rem;">
+                        <h4>Gorro Quirúrgico #044</h4>
+                        <p style="color: var(--color-text-light); font-size: 0.9rem; margin-bottom: 1rem;">Diseño
+                            exclusivo.</p>
+                        <div class="flex justify-between items-center"><span
+                                style="font-weight: 800; font-size: 1.2rem; color: var(--color-primary);">$25.000</span><button
+                                class="btn btn-primary add-to-cart-btn" data-id="prod_gorro_044"
+                                data-name="Gorro GDE044" data-price="25000">Añadir</button></div>
+                    </div>
+                </div>
+                <div class="card product-card" data-category="gorros">
+                    <div style="height: 300px; overflow: hidden; position: relative;"><img src="images/GDE045.jpg"
+                            alt="Gorro GDE045" style="width: 100%; height: 100%; object-fit: cover;"
+                            onerror="this.src='https://via.placeholder.com/300?text=Agotado'"></div>
+                    <div style="padding: 1.5rem;">
+                        <h4>Gorro Quirúrgico #045</h4>
+                        <p style="color: var(--color-text-light); font-size: 0.9rem; margin-bottom: 1rem;">Diseño
+                            exclusivo.</p>
+                        <div class="flex justify-between items-center"><span
+                                style="font-weight: 800; font-size: 1.2rem; color: var(--color-primary);">$25.000</span><button
+                                class="btn btn-primary add-to-cart-btn" data-id="prod_gorro_045"
+                                data-name="Gorro GDE045" data-price="25000">Añadir</button></div>
+                    </div>
+                </div>
+                <div class="card product-card" data-category="gorros">
+                    <div style="height: 300px; overflow: hidden; position: relative;"><img src="images/GDE046.jpg"
+                            alt="Gorro GDE046" style="width: 100%; height: 100%; object-fit: cover;"
+                            onerror="this.src='https://via.placeholder.com/300?text=Agotado'"></div>
+                    <div style="padding: 1.5rem;">
+                        <h4>Gorro Quirúrgico #046</h4>
+                        <p style="color: var(--color-text-light); font-size: 0.9rem; margin-bottom: 1rem;">Diseño
+                            exclusivo.</p>
+                        <div class="flex justify-between items-center"><span
+                                style="font-weight: 800; font-size: 1.2rem; color: var(--color-primary);">$25.000</span><button
+                                class="btn btn-primary add-to-cart-btn" data-id="prod_gorro_046"
+                                data-name="Gorro GDE046" data-price="25000">Añadir</button></div>
+                    </div>
+                </div>
+                <div class="card product-card" data-category="gorros">
+                    <div style="height: 300px; overflow: hidden; position: relative;"><img src="images/GDE047.jpg"
+                            alt="Gorro GDE047" style="width: 100%; height: 100%; object-fit: cover;"
+                            onerror="this.src='https://via.placeholder.com/300?text=Agotado'"></div>
+                    <div style="padding: 1.5rem;">
+                        <h4>Gorro Quirúrgico #047</h4>
+                        <p style="color: var(--color-text-light); font-size: 0.9rem; margin-bottom: 1rem;">Diseño
+                            exclusivo.</p>
+                        <div class="flex justify-between items-center"><span
+                                style="font-weight: 800; font-size: 1.2rem; color: var(--color-primary);">$25.000</span><button
+                                class="btn btn-primary add-to-cart-btn" data-id="prod_gorro_047"
+                                data-name="Gorro GDE047" data-price="25000">Añadir</button></div>
+                    </div>
+                </div>
+                <div class="card product-card" data-category="gorros">
+                    <div style="height: 300px; overflow: hidden; position: relative;"><img src="images/GDE048.jpg"
+                            alt="Gorro GDE048" style="width: 100%; height: 100%; object-fit: cover;"
+                            onerror="this.src='https://via.placeholder.com/300?text=Agotado'"></div>
+                    <div style="padding: 1.5rem;">
+                        <h4>Gorro Quirúrgico #048</h4>
+                        <p style="color: var(--color-text-light); font-size: 0.9rem; margin-bottom: 1rem;">Diseño
+                            exclusivo.</p>
+                        <div class="flex justify-between items-center"><span
+                                style="font-weight: 800; font-size: 1.2rem; color: var(--color-primary);">$25.000</span><button
+                                class="btn btn-primary add-to-cart-btn" data-id="prod_gorro_048"
+                                data-name="Gorro GDE048" data-price="25000">Añadir</button></div>
+                    </div>
+                </div>
+                <div class="card product-card" data-category="gorros">
+                    <div style="height: 300px; overflow: hidden; position: relative;"><img src="images/GDE049.jpg"
+                            alt="Gorro GDE049" style="width: 100%; height: 100%; object-fit: cover;"
+                            onerror="this.src='https://via.placeholder.com/300?text=Agotado'"></div>
+                    <div style="padding: 1.5rem;">
+                        <h4>Gorro Quirúrgico #049</h4>
+                        <p style="color: var(--color-text-light); font-size: 0.9rem; margin-bottom: 1rem;">Diseño
+                            exclusivo.</p>
+                        <div class="flex justify-between items-center"><span
+                                style="font-weight: 800; font-size: 1.2rem; color: var(--color-primary);">$25.000</span><button
+                                class="btn btn-primary add-to-cart-btn" data-id="prod_gorro_049"
+                                data-name="Gorro GDE049" data-price="25000">Añadir</button></div>
+                    </div>
+                </div>
+                <div class="card product-card" data-category="gorros">
+                    <div style="height: 300px; overflow: hidden; position: relative;"><img src="images/GDE050.jpg"
+                            alt="Gorro GDE050" style="width: 100%; height: 100%; object-fit: cover;"
+                            onerror="this.src='https://via.placeholder.com/300?text=Agotado'"></div>
+                    <div style="padding: 1.5rem;">
+                        <h4>Gorro Quirúrgico #050</h4>
+                        <p style="color: var(--color-text-light); font-size: 0.9rem; margin-bottom: 1rem;">Diseño
+                            exclusivo.</p>
+                        <div class="flex justify-between items-center"><span
+                                style="font-weight: 800; font-size: 1.2rem; color: var(--color-primary);">$25.000</span><button
+                                class="btn btn-primary add-to-cart-btn" data-id="prod_gorro_050"
+                                data-name="Gorro GDE050" data-price="25000">Añadir</button></div>
+                    </div>
+                </div>
+                <div class="card product-card" data-category="gorros">
+                    <div style="height: 300px; overflow: hidden; position: relative;"><img src="images/GDE051.jpg"
+                            alt="Gorro GDE051" style="width: 100%; height: 100%; object-fit: cover;"
+                            onerror="this.src='https://via.placeholder.com/300?text=Agotado'"></div>
+                    <div style="padding: 1.5rem;">
+                        <h4>Gorro Quirúrgico #051</h4>
+                        <p style="color: var(--color-text-light); font-size: 0.9rem; margin-bottom: 1rem;">Diseño
+                            exclusivo.</p>
+                        <div class="flex justify-between items-center"><span
+                                style="font-weight: 800; font-size: 1.2rem; color: var(--color-primary);">$25.000</span><button
+                                class="btn btn-primary add-to-cart-btn" data-id="prod_gorro_051"
+                                data-name="Gorro GDE051" data-price="25000">Añadir</button></div>
+                    </div>
+                </div>
+                <div class="card product-card" data-category="gorros">
+                    <div style="height: 300px; overflow: hidden; position: relative;"><img src="images/GDE052.jpg"
+                            alt="Gorro GDE052" style="width: 100%; height: 100%; object-fit: cover;"
+                            onerror="this.src='https://via.placeholder.com/300?text=Agotado'"></div>
+                    <div style="padding: 1.5rem;">
+                        <h4>Gorro Quirúrgico #052</h4>
+                        <p style="color: var(--color-text-light); font-size: 0.9rem; margin-bottom: 1rem;">Diseño
+                            exclusivo.</p>
+                        <div class="flex justify-between items-center"><span
+                                style="font-weight: 800; font-size: 1.2rem; color: var(--color-primary);">$25.000</span><button
+                                class="btn btn-primary add-to-cart-btn" data-id="prod_gorro_052"
+                                data-name="Gorro GDE052" data-price="25000">Añadir</button></div>
+                    </div>
+                </div>
+                <div class="card product-card" data-category="gorros">
+                    <div style="height: 300px; overflow: hidden; position: relative;"><img src="images/GDE053.jpg"
+                            alt="Gorro GDE053" style="width: 100%; height: 100%; object-fit: cover;"
+                            onerror="this.src='https://via.placeholder.com/300?text=Agotado'"></div>
+                    <div style="padding: 1.5rem;">
+                        <h4>Gorro Quirúrgico #053</h4>
+                        <p style="color: var(--color-text-light); font-size: 0.9rem; margin-bottom: 1rem;">Diseño
+                            exclusivo.</p>
+                        <div class="flex justify-between items-center"><span
+                                style="font-weight: 800; font-size: 1.2rem; color: var(--color-primary);">$25.000</span><button
+                                class="btn btn-primary add-to-cart-btn" data-id="prod_gorro_053"
+                                data-name="Gorro GDE053" data-price="25000">Añadir</button></div>
+                    </div>
+                </div>
+                <div class="card product-card" data-category="gorros">
+                    <div style="height: 300px; overflow: hidden; position: relative;"><img src="images/GDE054.jpg"
+                            alt="Gorro GDE054" style="width: 100%; height: 100%; object-fit: cover;"
+                            onerror="this.src='https://via.placeholder.com/300?text=Agotado'"></div>
+                    <div style="padding: 1.5rem;">
+                        <h4>Gorro Quirúrgico #054</h4>
+                        <p style="color: var(--color-text-light); font-size: 0.9rem; margin-bottom: 1rem;">Diseño
+                            exclusivo.</p>
+                        <div class="flex justify-between items-center"><span
+                                style="font-weight: 800; font-size: 1.2rem; color: var(--color-primary);">$25.000</span><button
+                                class="btn btn-primary add-to-cart-btn" data-id="prod_gorro_054"
+                                data-name="Gorro GDE054" data-price="25000">Añadir</button></div>
+                    </div>
+                </div>
+
+
+                <div class='card product-card' data-category="pines">
+                    <div style='height: 300px; overflow: hidden; position: relative;'><img
+                            src='images/CATALOGO DE PINES/IMG_8546.JPG' alt='Pin Diseño #1'
+                            style='width: 100%; height: 100%; object-fit: cover;'
+                            onerror='this.src=https://via.placeholder.com/300?text=Agotado'></div>
+                    <div style='padding: 1.5rem;'>
+                        <h4>Pin Diseño #1</h4>
+                        <p style='color: var(--color-text-light); font-size: 0.9rem; margin-bottom: 1rem;'>Metalizado y
+                            resistente.</p>
+                        <div class='flex justify-between items-center'><span
+                                style='font-weight: 800; font-size: 1.2rem; color: var(--color-primary);'>.000
+                                COP</span><button class='btn btn-primary add-to-cart-btn' data-id='prod_pin_1'
+                                data-name='Pin Diseño #1' data-price='12000'>Añadir</button></div>
+                    </div>
+                </div>
+                <div class='card product-card' data-category="pines">
+                    <div style='height: 300px; overflow: hidden; position: relative;'><img
+                            src='images/CATALOGO DE PINES/IMG_8548.JPG' alt='Pin Diseño #2'
+                            style='width: 100%; height: 100%; object-fit: cover;'
+                            onerror='this.src=https://via.placeholder.com/300?text=Agotado'>
+                        <span class="unit-badge">1 Unidad</span>
+                    </div>
+                    <div style='padding: 1.5rem;'>
+                        <h4>Pin Diseño #2</h4>
+                        <p style='color: var(--color-text-light); font-size: 0.9rem; margin-bottom: 1rem;'>Metalizado y
+                            resistente.</p>
+                        <div class='flex justify-between items-center'><span
+                                style='font-weight: 800; font-size: 1.2rem; color: var(--color-primary);'>$12.000</span><button
+                                class='btn btn-primary add-to-cart-btn' data-id='prod_pin_2' data-name='Pin Diseño #2'
+                                data-price='12000'>Añadir</button></div>
+                    </div>
+                </div>
+                <div class='card product-card' data-category="pines">
+                    <div style='height: 300px; overflow: hidden; position: relative;'><img
+                            src='images/CATALOGO DE PINES/IMG_8550.JPG' alt='Pin Diseño #3'
+                            style='width: 100%; height: 100%; object-fit: cover;'
+                            onerror='this.src=https://via.placeholder.com/300?text=Agotado'>
+                        <span class="unit-badge">1 Unidad</span>
+                    </div>
+                    <div style='padding: 1.5rem;'>
+                        <h4>Pin Diseño #3</h4>
+                        <p style='color: var(--color-text-light); font-size: 0.9rem; margin-bottom: 1rem;'>Metalizado y
+                            resistente.</p>
+                        <div class='flex justify-between items-center'><span
+                                style='font-weight: 800; font-size: 1.2rem; color: var(--color-primary);'>$12.000</span><button
+                                class='btn btn-primary add-to-cart-btn' data-id='prod_pin_3' data-name='Pin Diseño #3'
+                                data-price='12000'>Añadir</button></div>
+                    </div>
+                </div>
+                <div class='card product-card' data-category="pines">
+                    <div style='height: 300px; overflow: hidden; position: relative;'><img
+                            src='images/CATALOGO DE PINES/IMG_8551.JPG' alt='Pin Diseño #4'
+                            style='width: 100%; height: 100%; object-fit: cover;'
+                            onerror='this.src=https://via.placeholder.com/300?text=Agotado'>
+                        <span class="unit-badge">1 Unidad</span>
+                    </div>
+                    <div style='padding: 1.5rem;'>
+                        <h4>Pin Diseño #4</h4>
+                        <p style='color: var(--color-text-light); font-size: 0.9rem; margin-bottom: 1rem;'>Metalizado y
+                            resistente.</p>
+                        <div class='flex justify-between items-center'><span
+                                style='font-weight: 800; font-size: 1.2rem; color: var(--color-primary);'>$12.000</span><button
+                                class='btn btn-primary add-to-cart-btn' data-id='prod_pin_4' data-name='Pin Diseño #4'
+                                data-price='12000'>Añadir</button></div>
+                    </div>
+                </div>
+                <div class='card product-card' data-category="pines">
+                    <div style='height: 300px; overflow: hidden; position: relative;'><img
+                            src='images/CATALOGO DE PINES/IMG_8552.JPG' alt='Pin Diseño #5'
+                            style='width: 100%; height: 100%; object-fit: cover;'
+                            onerror='this.src=https://via.placeholder.com/300?text=Agotado'>
+                        <span class="unit-badge">1 Unidad</span>
+                    </div>
+                    <div style='padding: 1.5rem;'>
+                        <h4>Pin Diseño #5</h4>
+                        <p style='color: var(--color-text-light); font-size: 0.9rem; margin-bottom: 1rem;'>Metalizado y
+                            resistente.</p>
+                        <div class='flex justify-between items-center'><span
+                                style='font-weight: 800; font-size: 1.2rem; color: var(--color-primary);'>$12.000</span><button
+                                class='btn btn-primary add-to-cart-btn' data-id='prod_pin_5' data-name='Pin Diseño #5'
+                                data-price='12000'>Añadir</button></div>
+                    </div>
+                </div>
+                <div class='card product-card' data-category="pines">
+                    <div style='height: 300px; overflow: hidden; position: relative;'><img
+                            src='images/CATALOGO DE PINES/IMG_8553.JPG' alt='Pin Diseño #6'
+                            style='width: 100%; height: 100%; object-fit: cover;'
+                            onerror='this.src=https://via.placeholder.com/300?text=Agotado'>
+                        <span class="unit-badge">1 Unidad</span>
+                    </div>
+                    <div style='padding: 1.5rem;'>
+                        <h4>Pin Diseño #6</h4>
+                        <p style='color: var(--color-text-light); font-size: 0.9rem; margin-bottom: 1rem;'>Metalizado y
+                            resistente.</p>
+                        <div class='flex justify-between items-center'><span
+                                style='font-weight: 800; font-size: 1.2rem; color: var(--color-primary);'>$12.000</span><button
+                                class='btn btn-primary add-to-cart-btn' data-id='prod_pin_6' data-name='Pin Diseño #6'
+                                data-price='12000'>Añadir</button></div>
+                    </div>
+                </div>
+                <div class='card product-card' data-category="pines">
+                    <div style='height: 300px; overflow: hidden; position: relative;'><img
+                            src='images/CATALOGO DE PINES/IMG_8554.JPG' alt='Pin Diseño #7'
+                            style='width: 100%; height: 100%; object-fit: cover;'
+                            onerror='this.src=https://via.placeholder.com/300?text=Agotado'>
+                        <span class="unit-badge">1 Unidad</span>
+                    </div>
+                    <div style='padding: 1.5rem;'>
+                        <h4>Pin Diseño #7</h4>
+                        <p style='color: var(--color-text-light); font-size: 0.9rem; margin-bottom: 1rem;'>Metalizado y
+                            resistente.</p>
+                        <div class='flex justify-between items-center'><span
+                                style='font-weight: 800; font-size: 1.2rem; color: var(--color-primary);'>$12.000</span><button
+                                class='btn btn-primary add-to-cart-btn' data-id='prod_pin_7' data-name='Pin Diseño #7'
+                                data-price='12000'>Añadir</button></div>
+                    </div>
+                </div>
+                <div class='card product-card' data-category="pines">
+                    <div style='height: 300px; overflow: hidden; position: relative;'><img
+                            src='images/CATALOGO DE PINES/IMG_8556.JPG' alt='Pin Diseño #8'
+                            style='width: 100%; height: 100%; object-fit: cover;'
+                            onerror='this.src=https://via.placeholder.com/300?text=Agotado'>
+                        <span class="unit-badge">1 Unidad</span>
+                    </div>
+                    <div style='padding: 1.5rem;'>
+                        <h4>Pin Diseño #8</h4>
+                        <p style='color: var(--color-text-light); font-size: 0.9rem; margin-bottom: 1rem;'>Metalizado y
+                            resistente.</p>
+                        <div class='flex justify-between items-center'><span
+                                style='font-weight: 800; font-size: 1.2rem; color: var(--color-primary);'>$12.000</span><button
+                                class='btn btn-primary add-to-cart-btn' data-id='prod_pin_8' data-name='Pin Diseño #8'
+                                data-price='12000'>Añadir</button></div>
+                    </div>
+                </div>
+                <div class='card product-card' data-category="pines">
+                    <div style='height: 300px; overflow: hidden; position: relative;'><img
+                            src='images/CATALOGO DE PINES/IMG_8557.JPG' alt='Pin Diseño #9'
+                            style='width: 100%; height: 100%; object-fit: cover;'
+                            onerror='this.src=https://via.placeholder.com/300?text=Agotado'>
+                        <span class="unit-badge">1 Unidad</span>
+                    </div>
+                    <div style='padding: 1.5rem;'>
+                        <h4>Pin Diseño #9</h4>
+                        <p style='color: var(--color-text-light); font-size: 0.9rem; margin-bottom: 1rem;'>Metalizado y
+                            resistente.</p>
+                        <div class='flex justify-between items-center'><span
+                                style='font-weight: 800; font-size: 1.2rem; color: var(--color-primary);'>$12.000</span><button
+                                class='btn btn-primary add-to-cart-btn' data-id='prod_pin_9' data-name='Pin Diseño #9'
+                                data-price='12000'>Añadir</button></div>
+                    </div>
+                </div>
+                <div class='card product-card' data-category="pines">
+                    <div style='height: 300px; overflow: hidden; position: relative;'><img
+                            src='images/CATALOGO DE PINES/IMG_8558.JPG' alt='Pin Diseño #10'
+                            style='width: 100%; height: 100%; object-fit: cover;'
+                            onerror='this.src=https://via.placeholder.com/300?text=Agotado'>
+                        <span class="unit-badge">1 Unidad</span>
+                    </div>
+                    <div style='padding: 1.5rem;'>
+                        <h4>Pin Diseño #10</h4>
+                        <p style='color: var(--color-text-light); font-size: 0.9rem; margin-bottom: 1rem;'>Metalizado y
+                            resistente.</p>
+                        <div class='flex justify-between items-center'><span
+                                style='font-weight: 800; font-size: 1.2rem; color: var(--color-primary);'>$12.000</span><button
+                                class='btn btn-primary add-to-cart-btn' data-id='prod_pin_10' data-name='Pin Diseño #10'
+                                data-price='12000'>Añadir</button></div>
+                    </div>
+                </div>
+                <div class='card product-card' data-category="pines">
+                    <div style='height: 300px; overflow: hidden; position: relative;'><img
+                            src='images/CATALOGO DE PINES/IMG_8559.JPG' alt='Pin Diseño #11'
+                            style='width: 100%; height: 100%; object-fit: cover;'
+                            onerror='this.src=https://via.placeholder.com/300?text=Agotado'>
+                        <span class="unit-badge">1 Unidad</span>
+                    </div>
+                    <div style='padding: 1.5rem;'>
+                        <h4>Pin Diseño #11</h4>
+                        <p style='color: var(--color-text-light); font-size: 0.9rem; margin-bottom: 1rem;'>Metalizado y
+                            resistente.</p>
+                        <div class='flex justify-between items-center'><span
+                                style='font-weight: 800; font-size: 1.2rem; color: var(--color-primary);'>$12.000</span><button
+                                class='btn btn-primary add-to-cart-btn' data-id='prod_pin_11' data-name='Pin Diseño #11'
+                                data-price='12000'>Añadir</button></div>
+                    </div>
+                </div>
+                <div class='card product-card' data-category="pines">
+                    <div style='height: 300px; overflow: hidden; position: relative;'><img
+                            src='images/CATALOGO DE PINES/IMG_8561.JPG' alt='Pin Diseño #12'
+                            style='width: 100%; height: 100%; object-fit: cover;'
+                            onerror='this.src=https://via.placeholder.com/300?text=Agotado'>
+                        <span class="unit-badge">1 Unidad</span>
+                    </div>
+                    <div style='padding: 1.5rem;'>
+                        <h4>Pin Diseño #12</h4>
+                        <p style='color: var(--color-text-light); font-size: 0.9rem; margin-bottom: 1rem;'>Metalizado y
+                            resistente.</p>
+                        <div class='flex justify-between items-center'><span
+                                style='font-weight: 800; font-size: 1.2rem; color: var(--color-primary);'>$12.000</span><button
+                                class='btn btn-primary add-to-cart-btn' data-id='prod_pin_12' data-name='Pin Diseño #12'
+                                data-price='12000'>Añadir</button></div>
+                    </div>
+                </div>
+                <div class='card product-card' data-category="pines">
+                    <div style='height: 300px; overflow: hidden; position: relative;'><img
+                            src='images/CATALOGO DE PINES/IMG_8562.JPG' alt='Pin Diseño #13'
+                            style='width: 100%; height: 100%; object-fit: cover;'
+                            onerror='this.src=https://via.placeholder.com/300?text=Agotado'>
+                        <span class="unit-badge">1 Unidad</span>
+                    </div>
+                    <div style='padding: 1.5rem;'>
+                        <h4>Pin Diseño #13</h4>
+                        <p style='color: var(--color-text-light); font-size: 0.9rem; margin-bottom: 1rem;'>Metalizado y
+                            resistente.</p>
+                        <div class='flex justify-between items-center'><span
+                                style='font-weight: 800; font-size: 1.2rem; color: var(--color-primary);'>$12.000</span><button
+                                class='btn btn-primary add-to-cart-btn' data-id='prod_pin_13' data-name='Pin Diseño #13'
+                                data-price='12000'>Añadir</button></div>
+                    </div>
+                </div>
+                <div class='card product-card' data-category="pines">
+                    <div style='height: 300px; overflow: hidden; position: relative;'><img
+                            src='images/CATALOGO DE PINES/IMG_8563.JPG' alt='Pin Diseño #14'
+                            style='width: 100%; height: 100%; object-fit: cover;'
+                            onerror='this.src=https://via.placeholder.com/300?text=Agotado'>
+                        <span class="unit-badge">1 Unidad</span>
+                    </div>
+                    <div style='padding: 1.5rem;'>
+                        <h4>Pin Diseño #14</h4>
+                        <p style='color: var(--color-text-light); font-size: 0.9rem; margin-bottom: 1rem;'>Metalizado y
+                            resistente.</p>
+                        <div class='flex justify-between items-center'><span
+                                style='font-weight: 800; font-size: 1.2rem; color: var(--color-primary);'>$12.000</span><button
+                                class='btn btn-primary add-to-cart-btn' data-id='prod_pin_14' data-name='Pin Diseño #14'
+                                data-price='12000'>Añadir</button></div>
+                    </div>
+                </div>
+                <div class='card product-card' data-category="pines">
+                    <div style='height: 300px; overflow: hidden; position: relative;'><img
+                            src='images/CATALOGO DE PINES/IMG_8567.JPG' alt='Pin Diseño #15'
+                            style='width: 100%; height: 100%; object-fit: cover;'
+                            onerror='this.src=https://via.placeholder.com/300?text=Agotado'>
+                        <span class="unit-badge">1 Unidad</span>
+                    </div>
+                    <div style='padding: 1.5rem;'>
+                        <h4>Pin Diseño #15</h4>
+                        <p style='color: var(--color-text-light); font-size: 0.9rem; margin-bottom: 1rem;'>Metalizado y
+                            resistente.</p>
+                        <div class='flex justify-between items-center'><span
+                                style='font-weight: 800; font-size: 1.2rem; color: var(--color-primary);'>$12.000</span><button
+                                class='btn btn-primary add-to-cart-btn' data-id='prod_pin_15' data-name='Pin Diseño #15'
+                                data-price='12000'>Añadir</button></div>
+                    </div>
+                </div>
+                <div class='card product-card' data-category="pines">
+                    <div style='height: 300px; overflow: hidden; position: relative;'><img
+                            src='images/CATALOGO DE PINES/IMG_8568.JPG' alt='Pin Diseño #16'
+                            style='width: 100%; height: 100%; object-fit: cover;'
+                            onerror='this.src=https://via.placeholder.com/300?text=Agotado'>
+                        <span class="unit-badge">1 Unidad</span>
+                    </div>
+                    <div style='padding: 1.5rem;'>
+                        <h4>Pin Diseño #16</h4>
+                        <p style='color: var(--color-text-light); font-size: 0.9rem; margin-bottom: 1rem;'>Metalizado y
+                            resistente.</p>
+                        <div class='flex justify-between items-center'><span
+                                style='font-weight: 800; font-size: 1.2rem; color: var(--color-primary);'>$12.000</span><button
+                                class='btn btn-primary add-to-cart-btn' data-id='prod_pin_16' data-name='Pin Diseño #16'
+                                data-price='12000'>Añadir</button></div>
+                    </div>
+                </div>
+                <div class='card product-card' data-category="pines">
+                    <div style='height: 300px; overflow: hidden; position: relative;'><img
+                            src='images/CATALOGO DE PINES/IMG_8569.JPG' alt='Pin Diseño #17'
+                            style='width: 100%; height: 100%; object-fit: cover;'
+                            onerror='this.src=https://via.placeholder.com/300?text=Agotado'>
+                        <span class="unit-badge">1 Unidad</span>
+                    </div>
+                    <div style='padding: 1.5rem;'>
+                        <h4>Pin Diseño #17</h4>
+                        <p style='color: var(--color-text-light); font-size: 0.9rem; margin-bottom: 1rem;'>Metalizado y
+                            resistente.</p>
+                        <div class='flex justify-between items-center'><span
+                                style='font-weight: 800; font-size: 1.2rem; color: var(--color-primary);'>$12.000</span><button
+                                class='btn btn-primary add-to-cart-btn' data-id='prod_pin_17' data-name='Pin Diseño #17'
+                                data-price='12000'>Añadir</button></div>
+                    </div>
+                </div>
+                <div class='card product-card' data-category="pines">
+                    <div style='height: 300px; overflow: hidden; position: relative;'><img
+                            src='images/CATALOGO DE PINES/IMG_8602.JPG' alt='Pin Diseño #18'
+                            style='width: 100%; height: 100%; object-fit: cover;'
+                            onerror='this.src=https://via.placeholder.com/300?text=Agotado'>
+                        <span class="unit-badge">1 Unidad</span>
+                    </div>
+                    <div style='padding: 1.5rem;'>
+                        <h4>Pin Diseño #18</h4>
+                        <p style='color: var(--color-text-light); font-size: 0.9rem; margin-bottom: 1rem;'>Metalizado y
+                            resistente.</p>
+                        <div class='flex justify-between items-center'><span
+                                style='font-weight: 800; font-size: 1.2rem; color: var(--color-primary);'>$12.000</span><button
+                                class='btn btn-primary add-to-cart-btn' data-id='prod_pin_18' data-name='Pin Diseño #18'
+                                data-price='12000'>Añadir</button></div>
+                    </div>
+                </div>
+                <div class='card product-card' data-category="pines">
+                    <div style='height: 300px; overflow: hidden; position: relative;'><img
+                            src='images/CATALOGO DE PINES/IMG_8604.JPG' alt='Pin Diseño #19'
+                            style='width: 100%; height: 100%; object-fit: cover;'
+                            onerror='this.src=https://via.placeholder.com/300?text=Agotado'>
+                        <span class="unit-badge">1 Unidad</span>
+                    </div>
+                    <div style='padding: 1.5rem;'>
+                        <h4>Pin Diseño #19</h4>
+                        <p style='color: var(--color-text-light); font-size: 0.9rem; margin-bottom: 1rem;'>Metalizado y
+                            resistente.</p>
+                        <div class='flex justify-between items-center'><span
+                                style='font-weight: 800; font-size: 1.2rem; color: var(--color-primary);'>$12.000</span><button
+                                class='btn btn-primary add-to-cart-btn' data-id='prod_pin_19' data-name='Pin Diseño #19'
+                                data-price='12000'>Añadir</button></div>
+                    </div>
+                </div>
+                <div class='card product-card' data-category="pines">
+                    <div style='height: 300px; overflow: hidden; position: relative;'><img
+                            src='images/CATALOGO DE PINES/IMG_8606.JPG' alt='Pin Diseño #20'
+                            style='width: 100%; height: 100%; object-fit: cover;'
+                            onerror='this.src=https://via.placeholder.com/300?text=Agotado'>
+                        <span class="unit-badge">1 Unidad</span>
+                    </div>
+                    <div style='padding: 1.5rem;'>
+                        <h4>Pin Diseño #20</h4>
+                        <p style='color: var(--color-text-light); font-size: 0.9rem; margin-bottom: 1rem;'>Metalizado y
+                            resistente.</p>
+                        <div class='flex justify-between items-center'><span
+                                style='font-weight: 800; font-size: 1.2rem; color: var(--color-primary);'>$12.000</span><button
+                                class='btn btn-primary add-to-cart-btn' data-id='prod_pin_20' data-name='Pin Diseño #20'
+                                data-price='12000'>Añadir</button></div>
+                    </div>
+                </div>
+                <div class='card product-card' data-category="pines">
+                    <div style='height: 300px; overflow: hidden; position: relative;'><img
+                            src='images/CATALOGO DE PINES/IMG_8607.JPG' alt='Pin Diseño #21'
+                            style='width: 100%; height: 100%; object-fit: cover;'
+                            onerror='this.src=https://via.placeholder.com/300?text=Agotado'>
+                        <span class="unit-badge">1 Unidad</span>
+                    </div>
+                    <div style='padding: 1.5rem;'>
+                        <h4>Pin Diseño #21</h4>
+                        <p style='color: var(--color-text-light); font-size: 0.9rem; margin-bottom: 1rem;'>Metalizado y
+                            resistente.</p>
+                        <div class='flex justify-between items-center'><span
+                                style='font-weight: 800; font-size: 1.2rem; color: var(--color-primary);'>$12.000</span><button
+                                class='btn btn-primary add-to-cart-btn' data-id='prod_pin_21' data-name='Pin Diseño #21'
+                                data-price='12000'>Añadir</button></div>
+                    </div>
+                </div>
+                <div class='card product-card' data-category="pines">
+                    <div style='height: 300px; overflow: hidden; position: relative;'><img
+                            src='images/CATALOGO DE PINES/IMG_8608.JPG' alt='Pin Diseño #22'
+                            style='width: 100%; height: 100%; object-fit: cover;'
+                            onerror='this.src=https://via.placeholder.com/300?text=Agotado'>
+                        <span class="unit-badge">1 Unidad</span>
+                    </div>
+                    <div style='padding: 1.5rem;'>
+                        <h4>Pin Diseño #22</h4>
+                        <p style='color: var(--color-text-light); font-size: 0.9rem; margin-bottom: 1rem;'>Metalizado y
+                            resistente.</p>
+                        <div class='flex justify-between items-center'><span
+                                style='font-weight: 800; font-size: 1.2rem; color: var(--color-primary);'>$12.000</span><button
+                                class='btn btn-primary add-to-cart-btn' data-id='prod_pin_22' data-name='Pin Diseño #22'
+                                data-price='12000'>Añadir</button></div>
+                    </div>
+                </div>
+                <div class='card product-card' data-category="pines">
+                    <div style='height: 300px; overflow: hidden; position: relative;'><img
+                            src='images/CATALOGO DE PINES/IMG_8609.JPG' alt='Pin Diseño #23'
+                            style='width: 100%; height: 100%; object-fit: cover;'
+                            onerror='this.src=https://via.placeholder.com/300?text=Agotado'>
+                        <span class="unit-badge">1 Unidad</span>
+                    </div>
+                    <div style='padding: 1.5rem;'>
+                        <h4>Pin Diseño #23</h4>
+                        <p style='color: var(--color-text-light); font-size: 0.9rem; margin-bottom: 1rem;'>Metalizado y
+                            resistente.</p>
+                        <div class='flex justify-between items-center'><span
+                                style='font-weight: 800; font-size: 1.2rem; color: var(--color-primary);'>$12.000</span><button
+                                class='btn btn-primary add-to-cart-btn' data-id='prod_pin_23' data-name='Pin Diseño #23'
+                                data-price='12000'>Añadir</button></div>
+                    </div>
+                </div>
+                <div class='card product-card' data-category="pines">
+                    <div style='height: 300px; overflow: hidden; position: relative;'><img
+                            src='images/CATALOGO DE PINES/IMG_8610.JPG' alt='Pin Diseño #24'
+                            style='width: 100%; height: 100%; object-fit: cover;'
+                            onerror='this.src=https://via.placeholder.com/300?text=Agotado'>
+                        <span class="unit-badge">1 Unidad</span>
+                    </div>
+                    <div style='padding: 1.5rem;'>
+                        <h4>Pin Diseño #24</h4>
+                        <p style='color: var(--color-text-light); font-size: 0.9rem; margin-bottom: 1rem;'>Metalizado y
+                            resistente.</p>
+                        <div class='flex justify-between items-center'><span
+                                style='font-weight: 800; font-size: 1.2rem; color: var(--color-primary);'>$12.000</span><button
+                                class='btn btn-primary add-to-cart-btn' data-id='prod_pin_24' data-name='Pin Diseño #24'
+                                data-price='12000'>Añadir</button></div>
+                    </div>
+                </div>
+                <div class='card product-card' data-category="pines">
+                    <div style='height: 300px; overflow: hidden; position: relative;'><img
+                            src='images/CATALOGO DE PINES/IMG_8611.JPG' alt='Pin Diseño #25'
+                            style='width: 100%; height: 100%; object-fit: cover;'
+                            onerror='this.src=https://via.placeholder.com/300?text=Agotado'>
+                        <span class="unit-badge">1 Unidad</span>
+                    </div>
+                    <div style='padding: 1.5rem;'>
+                        <h4>Pin Diseño #25</h4>
+                        <p style='color: var(--color-text-light); font-size: 0.9rem; margin-bottom: 1rem;'>Metalizado y
+                            resistente.</p>
+                        <div class='flex justify-between items-center'><span
+                                style='font-weight: 800; font-size: 1.2rem; color: var(--color-primary);'>$12.000</span><button
+                                class='btn btn-primary add-to-cart-btn' data-id='prod_pin_25' data-name='Pin Diseño #25'
+                                data-price='12000'>Añadir</button></div>
+                    </div>
+                </div>
+                <div class='card product-card' data-category="pines">
+                    <div style='height: 300px; overflow: hidden; position: relative;'><img
+                            src='images/CATALOGO DE PINES/IMG_8612.JPG' alt='Pin Diseño #26'
+                            style='width: 100%; height: 100%; object-fit: cover;'
+                            onerror='this.src=https://via.placeholder.com/300?text=Agotado'>
+                        <span class="unit-badge">1 Unidad</span>
+                    </div>
+                    <div style='padding: 1.5rem;'>
+                        <h4>Pin Diseño #26</h4>
+                        <p style='color: var(--color-text-light); font-size: 0.9rem; margin-bottom: 1rem;'>Metalizado y
+                            resistente.</p>
+                        <div class='flex justify-between items-center'><span
+                                style='font-weight: 800; font-size: 1.2rem; color: var(--color-primary);'>$12.000</span><button
+                                class='btn btn-primary add-to-cart-btn' data-id='prod_pin_26' data-name='Pin Diseño #26'
+                                data-price='12000'>Añadir</button></div>
+                    </div>
+                </div>
+                <div class='card product-card' data-category="pines">
+                    <div style='height: 300px; overflow: hidden; position: relative;'><img
+                            src='images/CATALOGO DE PINES/IMG_8613.JPG' alt='Pin Diseño #27'
+                            style='width: 100%; height: 100%; object-fit: cover;'
+                            onerror='this.src=https://via.placeholder.com/300?text=Agotado'>
+                        <span class="unit-badge">1 Unidad</span>
+                    </div>
+                    <div style='padding: 1.5rem;'>
+                        <h4>Pin Diseño #27</h4>
+                        <p style='color: var(--color-text-light); font-size: 0.9rem; margin-bottom: 1rem;'>Metalizado y
+                            resistente.</p>
+                        <div class='flex justify-between items-center'><span
+                                style='font-weight: 800; font-size: 1.2rem; color: var(--color-primary);'>$12.000</span><button
+                                class='btn btn-primary add-to-cart-btn' data-id='prod_pin_27' data-name='Pin Diseño #27'
+                                data-price='12000'>Añadir</button></div>
+                    </div>
+                </div>
+                <div class='card product-card' data-category="pines">
+                    <div style='height: 300px; overflow: hidden; position: relative;'><img
+                            src='images/CATALOGO DE PINES/IMG_8614.JPG' alt='Pin Diseño #28'
+                            style='width: 100%; height: 100%; object-fit: cover;'
+                            onerror='this.src=https://via.placeholder.com/300?text=Agotado'>
+                        <span class="unit-badge">1 Unidad</span>
+                    </div>
+                    <div style='padding: 1.5rem;'>
+                        <h4>Pin Diseño #28</h4>
+                        <p style='color: var(--color-text-light); font-size: 0.9rem; margin-bottom: 1rem;'>Metalizado y
+                            resistente.</p>
+                        <div class='flex justify-between items-center'><span
+                                style='font-weight: 800; font-size: 1.2rem; color: var(--color-primary);'>$12.000</span><button
+                                class='btn btn-primary add-to-cart-btn' data-id='prod_pin_28' data-name='Pin Diseño #28'
+                                data-price='12000'>Añadir</button></div>
+                    </div>
+                </div>
+                <div class='card product-card' data-category="pines">
+                    <div style='height: 300px; overflow: hidden; position: relative;'><img
+                            src='images/CATALOGO DE PINES/IMG_8616.JPG' alt='Pin Diseño #29'
+                            style='width: 100%; height: 100%; object-fit: cover;'
+                            onerror='this.src=https://via.placeholder.com/300?text=Agotado'>
+                        <span class="unit-badge">1 Unidad</span>
+                    </div>
+                    <div style='padding: 1.5rem;'>
+                        <h4>Pin Diseño #29</h4>
+                        <p style='color: var(--color-text-light); font-size: 0.9rem; margin-bottom: 1rem;'>Metalizado y
+                            resistente.</p>
+                        <div class='flex justify-between items-center'><span
+                                style='font-weight: 800; font-size: 1.2rem; color: var(--color-primary);'>$12.000</span><button
+                                class='btn btn-primary add-to-cart-btn' data-id='prod_pin_29' data-name='Pin Diseño #29'
+                                data-price='12000'>Añadir</button></div>
+                    </div>
+                </div>
+                <div class='card product-card' data-category="pines">
+                    <div style='height: 300px; overflow: hidden; position: relative;'><img
+                            src='images/CATALOGO DE PINES/IMG_8617.JPG' alt='Pin Diseño #30'
+                            style='width: 100%; height: 100%; object-fit: cover;'
+                            onerror='this.src=https://via.placeholder.com/300?text=Agotado'>
+                        <span class="unit-badge">1 Unidad</span>
+                    </div>
+                    <div style='padding: 1.5rem;'>
+                        <h4>Pin Diseño #30</h4>
+                        <p style='color: var(--color-text-light); font-size: 0.9rem; margin-bottom: 1rem;'>Metalizado y
+                            resistente.</p>
+                        <div class='flex justify-between items-center'><span
+                                style='font-weight: 800; font-size: 1.2rem; color: var(--color-primary);'>$12.000</span><button
+                                class='btn btn-primary add-to-cart-btn' data-id='prod_pin_30' data-name='Pin Diseño #30'
+                                data-price='12000'>Añadir</button></div>
+                    </div>
+                </div>
+                <div class='card product-card' data-category="pines">
+                    <div style='height: 300px; overflow: hidden; position: relative;'><img
+                            src='images/CATALOGO DE PINES/IMG_8618.JPG' alt='Pin Diseño #31'
+                            style='width: 100%; height: 100%; object-fit: cover;'
+                            onerror='this.src=https://via.placeholder.com/300?text=Agotado'>
+                        <span class="unit-badge">1 Unidad</span>
+                    </div>
+                    <div style='padding: 1.5rem;'>
+                        <h4>Pin Diseño #31</h4>
+                        <p style='color: var(--color-text-light); font-size: 0.9rem; margin-bottom: 1rem;'>Metalizado y
+                            resistente.</p>
+                        <div class='flex justify-between items-center'><span
+                                style='font-weight: 800; font-size: 1.2rem; color: var(--color-primary);'>$12.000</span><button
+                                class='btn btn-primary add-to-cart-btn' data-id='prod_pin_31' data-name='Pin Diseño #31'
+                                data-price='12000'>Añadir</button></div>
+                    </div>
+                </div>
+                <div class='card product-card' data-category="pines">
+                    <div style='height: 300px; overflow: hidden; position: relative;'><img
+                            src='images/CATALOGO DE PINES/IMG_8619.JPG' alt='Pin Diseño #32'
+                            style='width: 100%; height: 100%; object-fit: cover;'
+                            onerror='this.src=https://via.placeholder.com/300?text=Agotado'>
+                        <span class="unit-badge">1 Unidad</span>
+                    </div>
+                    <div style='padding: 1.5rem;'>
+                        <h4>Pin Diseño #32</h4>
+                        <p style='color: var(--color-text-light); font-size: 0.9rem; margin-bottom: 1rem;'>Metalizado y
+                            resistente.</p>
+                        <div class='flex justify-between items-center'><span
+                                style='font-weight: 800; font-size: 1.2rem; color: var(--color-primary);'>$12.000</span><button
+                                class='btn btn-primary add-to-cart-btn' data-id='prod_pin_32' data-name='Pin Diseño #32'
+                                data-price='12000'>Añadir</button></div>
+                    </div>
+                </div>
+                <div class='card product-card' data-category="pines">
+                    <div style='height: 300px; overflow: hidden; position: relative;'><img
+                            src='images/CATALOGO DE PINES/IMG_8621.JPG' alt='Pin Diseño #33'
+                            style='width: 100%; height: 100%; object-fit: cover;'
+                            onerror='this.src=https://via.placeholder.com/300?text=Agotado'>
+                        <span class="unit-badge">1 Unidad</span>
+                    </div>
+                    <div style='padding: 1.5rem;'>
+                        <h4>Pin Diseño #33</h4>
+                        <p style='color: var(--color-text-light); font-size: 0.9rem; margin-bottom: 1rem;'>Metalizado y
+                            resistente.</p>
+                        <div class='flex justify-between items-center'><span
+                                style='font-weight: 800; font-size: 1.2rem; color: var(--color-primary);'>$12.000</span><button
+                                class='btn btn-primary add-to-cart-btn' data-id='prod_pin_33' data-name='Pin Diseño #33'
+                                data-price='12000'>Añadir</button></div>
+                    </div>
+                </div>
+                <div class='card product-card' data-category="pines">
+                    <div style='height: 300px; overflow: hidden; position: relative;'><img
+                            src='images/CATALOGO DE PINES/IMG_8623.JPG' alt='Pin Diseño #34'
+                            style='width: 100%; height: 100%; object-fit: cover;'
+                            onerror='this.src=https://via.placeholder.com/300?text=Agotado'>
+                        <span class="unit-badge">1 Unidad</span>
+                    </div>
+                    <div style='padding: 1.5rem;'>
+                        <h4>Pin Diseño #34</h4>
+                        <p style='color: var(--color-text-light); font-size: 0.9rem; margin-bottom: 1rem;'>Metalizado y
+                            resistente.</p>
+                        <div class='flex justify-between items-center'><span
+                                style='font-weight: 800; font-size: 1.2rem; color: var(--color-primary);'>$12.000</span><button
+                                class='btn btn-primary add-to-cart-btn' data-id='prod_pin_34' data-name='Pin Diseño #34'
+                                data-price='12000'>Añadir</button></div>
+                    </div>
+                </div>
+                <div class='card product-card' data-category="pines">
+                    <div style='height: 300px; overflow: hidden; position: relative;'><img
+                            src='images/CATALOGO DE PINES/IMG_8629.JPG' alt='Pin Diseño #35'
+                            style='width: 100%; height: 100%; object-fit: cover;'
+                            onerror='this.src=https://via.placeholder.com/300?text=Agotado'>
+                        <span class="unit-badge">1 Unidad</span>
+                    </div>
+                    <div style='padding: 1.5rem;'>
+                        <h4>Pin Diseño #35</h4>
+                        <p style='color: var(--color-text-light); font-size: 0.9rem; margin-bottom: 1rem;'>Metalizado y
+                            resistente.</p>
+                        <div class='flex justify-between items-center'><span
+                                style='font-weight: 800; font-size: 1.2rem; color: var(--color-primary);'>$12.000</span><button
+                                class='btn btn-primary add-to-cart-btn' data-id='prod_pin_35' data-name='Pin Diseño #35'
+                                data-price='12000'>Añadir</button></div>
+                    </div>
+                </div>
+                <div class='card product-card' data-category="pines">
+                    <div style='height: 300px; overflow: hidden; position: relative;'><img
+                            src='images/CATALOGO DE PINES/IMG_8630.JPG' alt='Pin Diseño #36'
+                            style='width: 100%; height: 100%; object-fit: cover;'
+                            onerror='this.src=https://via.placeholder.com/300?text=Agotado'>
+                        <span class="unit-badge">1 Unidad</span>
+                    </div>
+                    <div style='padding: 1.5rem;'>
+                        <h4>Pin Diseño #36</h4>
+                        <p style='color: var(--color-text-light); font-size: 0.9rem; margin-bottom: 1rem;'>Metalizado y
+                            resistente.</p>
+                        <div class='flex justify-between items-center'><span
+                                style='font-weight: 800; font-size: 1.2rem; color: var(--color-primary);'>$12.000</span><button
+                                class='btn btn-primary add-to-cart-btn' data-id='prod_pin_36' data-name='Pin Diseño #36'
+                                data-price='12000'>Añadir</button></div>
+                    </div>
+                </div>
+                <div class='card product-card' data-category="pines">
+                    <div style='height: 300px; overflow: hidden; position: relative;'><img
+                            src='images/CATALOGO DE PINES/IMG_8631.JPG' alt='Pin Diseño #37'
+                            style='width: 100%; height: 100%; object-fit: cover;'
+                            onerror='this.src=https://via.placeholder.com/300?text=Agotado'>
+                        <span class="unit-badge">1 Unidad</span>
+                    </div>
+                    <div style='padding: 1.5rem;'>
+                        <h4>Pin Diseño #37</h4>
+                        <p style='color: var(--color-text-light); font-size: 0.9rem; margin-bottom: 1rem;'>Metalizado y
+                            resistente.</p>
+                        <div class='flex justify-between items-center'><span
+                                style='font-weight: 800; font-size: 1.2rem; color: var(--color-primary);'>$12.000</span><button
+                                class='btn btn-primary add-to-cart-btn' data-id='prod_pin_37' data-name='Pin Diseño #37'
+                                data-price='12000'>Añadir</button></div>
+                    </div>
+                </div>
+                <div class='card product-card' data-category="pines">
+                    <div style='height: 300px; overflow: hidden; position: relative;'><img
+                            src='images/CATALOGO DE PINES/IMG_8632.JPG' alt='Pin Diseño #38'
+                            style='width: 100%; height: 100%; object-fit: cover;'
+                            onerror='this.src=https://via.placeholder.com/300?text=Agotado'>
+                        <span class="unit-badge">1 Unidad</span>
+                    </div>
+                    <div style='padding: 1.5rem;'>
+                        <h4>Pin Diseño #38</h4>
+                        <p style='color: var(--color-text-light); font-size: 0.9rem; margin-bottom: 1rem;'>Metalizado y
+                            resistente.</p>
+                        <div class='flex justify-between items-center'><span
+                                style='font-weight: 800; font-size: 1.2rem; color: var(--color-primary);'>$12.000</span><button
+                                class='btn btn-primary add-to-cart-btn' data-id='prod_pin_38' data-name='Pin Diseño #38'
+                                data-price='12000'>Añadir</button></div>
+                    </div>
+                </div>
+                <div class='card product-card' data-category="pines">
+                    <div style='height: 300px; overflow: hidden; position: relative;'><img
+                            src='images/CATALOGO DE PINES/IMG_8633.JPG' alt='Pin Diseño #39'
+                            style='width: 100%; height: 100%; object-fit: cover;'
+                            onerror='this.src=https://via.placeholder.com/300?text=Agotado'>
+                        <span class="unit-badge">1 Unidad</span>
+                    </div>
+                    <div style='padding: 1.5rem;'>
+                        <h4>Pin Diseño #39</h4>
+                        <p style='color: var(--color-text-light); font-size: 0.9rem; margin-bottom: 1rem;'>Metalizado y
+                            resistente.</p>
+                        <div class='flex justify-between items-center'><span
+                                style='font-weight: 800; font-size: 1.2rem; color: var(--color-primary);'>$12.000</span><button
+                                class='btn btn-primary add-to-cart-btn' data-id='prod_pin_39' data-name='Pin Diseño #39'
+                                data-price='12000'>Añadir</button></div>
+                    </div>
+                </div>
+                <div class='card product-card' data-category="pines">
+                    <div style='height: 300px; overflow: hidden; position: relative;'><img
+                            src='images/CATALOGO DE PINES/IMG_8634.JPG' alt='Pin Diseño #40'
+                            style='width: 100%; height: 100%; object-fit: cover;'
+                            onerror='this.src=https://via.placeholder.com/300?text=Agotado'>
+                        <span class="unit-badge">1 Unidad</span>
+                    </div>
+                    <div style='padding: 1.5rem;'>
+                        <h4>Pin Diseño #40</h4>
+                        <p style='color: var(--color-text-light); font-size: 0.9rem; margin-bottom: 1rem;'>Metalizado y
+                            resistente.</p>
+                        <div class='flex justify-between items-center'><span
+                                style='font-weight: 800; font-size: 1.2rem; color: var(--color-primary);'>$12.000</span><button
+                                class='btn btn-primary add-to-cart-btn' data-id='prod_pin_40' data-name='Pin Diseño #40'
+                                data-price='12000'>Añadir</button></div>
+                    </div>
+                </div>
+                <div class='card product-card' data-category="pines">
+                    <div style='height: 300px; overflow: hidden; position: relative;'><img
+                            src='images/CATALOGO DE PINES/IMG_8635.JPG' alt='Pin Diseño #41'
+                            style='width: 100%; height: 100%; object-fit: cover;'
+                            onerror='this.src=https://via.placeholder.com/300?text=Agotado'>
+                        <span class="unit-badge">1 Unidad</span>
+                    </div>
+                    <div style='padding: 1.5rem;'>
+                        <h4>Pin Diseño #41</h4>
+                        <p style='color: var(--color-text-light); font-size: 0.9rem; margin-bottom: 1rem;'>Metalizado y
+                            resistente.</p>
+                        <div class='flex justify-between items-center'><span
+                                style='font-weight: 800; font-size: 1.2rem; color: var(--color-primary);'>$12.000</span><button
+                                class='btn btn-primary add-to-cart-btn' data-id='prod_pin_41' data-name='Pin Diseño #41'
+                                data-price='12000'>Añadir</button></div>
+                    </div>
+                </div>
+                <div class='card product-card' data-category="pines">
+                    <div style='height: 300px; overflow: hidden; position: relative;'><img
+                            src='images/CATALOGO DE PINES/IMG_8636.JPG' alt='Pin Diseño #42'
+                            style='width: 100%; height: 100%; object-fit: cover;'
+                            onerror='this.src=https://via.placeholder.com/300?text=Agotado'>
+                        <span class="unit-badge">1 Unidad</span>
+                    </div>
+                    <div style='padding: 1.5rem;'>
+                        <h4>Pin Diseño #42</h4>
+                        <p style='color: var(--color-text-light); font-size: 0.9rem; margin-bottom: 1rem;'>Metalizado y
+                            resistente.</p>
+                        <div class='flex justify-between items-center'><span
+                                style='font-weight: 800; font-size: 1.2rem; color: var(--color-primary);'>$12.000</span><button
+                                class='btn btn-primary add-to-cart-btn' data-id='prod_pin_42' data-name='Pin Diseño #42'
+                                data-price='12000'>Añadir</button></div>
+                    </div>
+                </div>
+                <div class='card product-card' data-category="pines">
+                    <div style='height: 300px; overflow: hidden; position: relative;'><img
+                            src='images/CATALOGO DE PINES/IMG_8637.JPG' alt='Pin Diseño #43'
+                            style='width: 100%; height: 100%; object-fit: cover;'
+                            onerror='this.src=https://via.placeholder.com/300?text=Agotado'>
+                        <span class="unit-badge">1 Unidad</span>
+                    </div>
+                    <div style='padding: 1.5rem;'>
+                        <h4>Pin Diseño #43</h4>
+                        <p style='color: var(--color-text-light); font-size: 0.9rem; margin-bottom: 1rem;'>Metalizado y
+                            resistente.</p>
+                        <div class='flex justify-between items-center'><span
+                                style='font-weight: 800; font-size: 1.2rem; color: var(--color-primary);'>$12.000</span><button
+                                class='btn btn-primary add-to-cart-btn' data-id='prod_pin_43' data-name='Pin Diseño #43'
+                                data-price='12000'>Añadir</button></div>
+                    </div>
+                </div>
+                <div class='card product-card'>
+                    <div style='height: 300px; overflow: hidden; position: relative;'><img
+                            src='images/CATALOGO DE PINES/IMG_8638.JPG' alt='Pin Diseño #44'
+                            style='width: 100%; height: 100%; object-fit: cover;'
+                            onerror='this.src=https://via.placeholder.com/300?text=Agotado'>
+                        <span class="unit-badge">1 Unidad</span>
+                    </div>
+                    <div style='padding: 1.5rem;'>
+                        <h4>Pin Diseño #44</h4>
+                        <p style='color: var(--color-text-light); font-size: 0.9rem; margin-bottom: 1rem;'>Metalizado y
+                            resistente.</p>
+                        <div class='flex justify-between items-center'><span
+                                style='font-weight: 800; font-size: 1.2rem; color: var(--color-primary);'>$12.000</span><button
+                                class='btn btn-primary add-to-cart-btn' data-id='prod_pin_44' data-name='Pin Diseño #44'
+                                data-price='12000'>Añadir</button></div>
+                    </div>
+                </div>
+                <div class='card product-card'>
+                    <div style='height: 300px; overflow: hidden; position: relative;'><img
+                            src='images/CATALOGO DE PINES/IMG_9405.jpg' alt='Pin Diseño #45'
+                            style='width: 100%; height: 100%; object-fit: cover;'
+                            onerror='this.src=https://via.placeholder.com/300?text=Agotado'>
+                        <span class="unit-badge">1 Unidad</span>
+                    </div>
+                    <div style='padding: 1.5rem;'>
+                        <h4>Pin Diseño #45</h4>
+                        <p style='color: var(--color-text-light); font-size: 0.9rem; margin-bottom: 1rem;'>Metalizado y
+                            resistente.</p>
+                        <div class='flex justify-between items-center'><span
+                                style='font-weight: 800; font-size: 1.2rem; color: var(--color-primary);'>$12.000</span><button
+                                class='btn btn-primary add-to-cart-btn' data-id='prod_pin_45' data-name='Pin Diseño #45'
+                                data-price='12000'>Añadir</button></div>
+                    </div>
+                </div>
+                <div class='card product-card'>
+                    <div style='height: 300px; overflow: hidden; position: relative;'><img
+                            src='images/CATALOGO DE PINES/IMG_9406.JPG' alt='Pin Diseño #46'
+                            style='width: 100%; height: 100%; object-fit: cover;'
+                            onerror='this.src=https://via.placeholder.com/300?text=Agotado'>
+                        <span class="unit-badge">1 Unidad</span>
+                    </div>
+                    <div style='padding: 1.5rem;'>
+                        <h4>Pin Diseño #46</h4>
+                        <p style='color: var(--color-text-light); font-size: 0.9rem; margin-bottom: 1rem;'>Metalizado y
+                            resistente.</p>
+                        <div class='flex justify-between items-center'><span
+                                style='font-weight: 800; font-size: 1.2rem; color: var(--color-primary);'>$12.000</span><button
+                                class='btn btn-primary add-to-cart-btn' data-id='prod_pin_46' data-name='Pin Diseño #46'
+                                data-price='12000'>Añadir</button></div>
+                    </div>
+                </div>
+                <div class='card product-card'>
+                    <div style='height: 300px; overflow: hidden; position: relative;'><img
+                            src='images/CATALOGO DE PINES/IMG_9407.jpg' alt='Pin Diseño #47'
+                            style='width: 100%; height: 100%; object-fit: cover;'
+                            onerror='this.src=https://via.placeholder.com/300?text=Agotado'>
+                        <span class="unit-badge">1 Unidad</span>
+                    </div>
+                    <div style='padding: 1.5rem;'>
+                        <h4>Pin Diseño #47</h4>
+                        <p style='color: var(--color-text-light); font-size: 0.9rem; margin-bottom: 1rem;'>Metalizado y
+                            resistente.</p>
+                        <div class='flex justify-between items-center'><span
+                                style='font-weight: 800; font-size: 1.2rem; color: var(--color-primary);'>$12.000</span><button
+                                class='btn btn-primary add-to-cart-btn' data-id='prod_pin_47' data-name='Pin Diseño #47'
+                                data-price='12000'>Añadir</button></div>
+                    </div>
+                </div>
+                <div class='card product-card'>
+                    <div style='height: 300px; overflow: hidden; position: relative;'><img
+                            src='images/CATALOGO DE PINES/Tezza-2534.JPG' alt='Pin Diseño #48'
+                            style='width: 100%; height: 100%; object-fit: cover;'
+                            onerror='this.src=https://via.placeholder.com/300?text=Agotado'>
+                        <span class="unit-badge">1 Unidad</span>
+                    </div>
+                    <div style='padding: 1.5rem;'>
+                        <h4>Pin Diseño #48</h4>
+                        <p style='color: var(--color-text-light); font-size: 0.9rem; margin-bottom: 1rem;'>Metalizado y
+                            resistente.</p>
+                        <div class='flex justify-between items-center'><span
+                                style='font-weight: 800; font-size: 1.2rem; color: var(--color-primary);'>$12.000</span><button
+                                class='btn btn-primary add-to-cart-btn' data-id='prod_pin_48' data-name='Pin Diseño #48'
+                                data-price='12000'>Añadir</button></div>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="text-center" style="margin-top: 4rem;">
+                <p>Mostrando una selección de nuestros mejores productos.</p>
+            </div>
+        </div>
+    </main>
+
+    <div id="footer-placeholder"></div>
+    <!-- Product Preview Modal -->
+    <div id="product-preview-modal" class="modal-overlay">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closePreviewModal()">&times;</button>
+            <div class="modal-image">
+                <img id="modal-img" src="" alt="Producto"
+                    style="width: 100%; height: 100%; object-fit: cover; border-radius: var(--radius-md);">
+            </div>
+            <div class="modal-details">
+                <h2 id="modal-title" style="margin-bottom: 1rem; color: var(--color-primary);"></h2>
+                <p id="modal-desc"
+                    style="color: var(--color-text-main); margin-bottom: 1.5rem; font-size: 1.1rem; line-height: 1.6;">
+                </p>
+                <div style="margin-bottom: 2rem;">
+                    <span id="modal-price"
+                        style="font-size: 2rem; font-weight: 800; color: var(--color-secondary);"></span>
+                </div>
+                <button id="modal-add-btn" class="btn btn-primary"
+                    style="width: 100%; padding: 1rem; font-size: 1.2rem;">
+                    Añadir al Carrito <span style="margin-left:0.5rem">💉</span>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/components.js"></script>
+    <script src="js/app.js"></script>
+</body>
+
+</html>

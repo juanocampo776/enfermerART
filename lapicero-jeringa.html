@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lapicero en Forma de Jeringa - enfermerArt</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- === BLOQUE DE FUENTES CORRECTO === -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Merriweather:wght@400;700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header class="main-header">
+        <div class="container header-container">
+            <a href="index.html" class="logo-link"><img src="images/logo.jpeg" alt="Logo de enfermerArt" class="logo-image"></a>
+            <nav class="desktop-nav">
+                <ul>
+                    <li><a href="tienda.html">Tienda</a></li>
+                    <li><a href="#">Novedades</a></li>
+                    <li><a href="sobre-mi.html">Sobre Mí</a></li>
+                    <li><a href="contacto.html">Contacto</a></li>
+                </ul>
+            </nav>
+            <div class="header-icons">
+                <a href="#" class="icon-link" aria-label="Buscar"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-5.197-5.197m0 0A7.5 7.5 0 105.196 5.196a7.5 7.5 0 0010.607 10.607z"></path></svg></a>
+                <a href="carrito.html" class="icon-link" aria-label="Carrito de compras"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M2.25 2.25a.75.75 0 000 1.5h1.386c.17 0 .318.114.362.278l2.558 9.592a3.752 3.752 0 00-2.806 3.63c0 .414.336.75.75.75h15.75a.75.75 0 000-1.5H5.378A2.25 2.25 0 017.5 15h11.218a.75.75 0 00.744-.648l2.554-9.592a.75.75 0 00-.744-.852H4.282L3.11 3H2.25zM6 18a1.5 1.5 0 11-3 0 1.5 1.5 0 013 0zM15.75 18a1.5 1.5 0 11-3 0 1.5 1.5 0 013 0z" /></svg></a>
+            </div>
+            <button class="mobile-nav-toggle" aria-controls="mobile-navigation" aria-expanded="false"><span class="hamburger-icon"></span></button>
+        </div>
+        <nav class="mobile-nav" id="mobile-navigation">
+            <ul>
+                <li><a href="tienda.html">Tienda</a></li>
+                <li><a href="#">Novedades</a></li>
+                <li><a href="sobre-mi.html">Sobre Mí</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main data-product-id="prod_jeringa_01">
+        <div class="product-detail-container container">
+            <div class="product-detail-grid">
+                <section class="product-gallery">
+                    <div class="main-image">
+                        <img id="mainProductImage" src="images/lapicero_jeringa_1.png" alt="Lapicero en forma de jeringa">
+                    </div>
+                    <div class="thumbnail-images">
+                        <img src="images/lapicero_jeringa_1.png" alt="Vista 1 del lapicero jeringa" class="active">
+                        <img src="images/lapicero_jeringa_2.png" alt="Vista 2 del lapicero jeringa">
+                        <img src="images/lapicero_jeringa_3.png" alt="Vista 3 del lapicero jeringa">
+                    </div>
+                </section>
+                <section class="product-details-content">
+                    <h1 class="product-title-detail">Lapicero en Forma de Jeringa (Unidad)</h1>
+                    <p class="product-price-detail">$7.000 COP</p>
+                    <p class="product-short-description">
+                        ¡Dale una dosis de diversión a tus apuntes! Este lapicero con forma de jeringa tiene un diseño único y llamativo, perfecto para destacar en la universidad o en el hospital.
+                    </p>
+                    <div class="purchase-options">
+                        <div class="quantity-selector"><label for="quantity">Cantidad:</label><input type="number" id="quantity" name="quantity" value="1" min="1"></div>
+                        <button class="add-to-cart-btn-large">Añadir al carrito</button>
+                    </div>
+                </section>
+            </div>
+            <section class="product-long-description">
+                <h2>Detalles del Producto</h2>
+                <p>Este lapicero es el detalle perfecto y funcional para cualquier profesional o estudiante del área de la salud. ¡Escribir nunca fue tan original!</p>
+                <ul>
+                    <li><strong>Venta por:</strong> Unidad.</li>
+                    <li><strong>Color de Tinta:</strong> Negra, escritura suave.</li>
+                    <li><strong>Material:</strong> Plástico de alta durabilidad con líquido de color no tóxico.</li>
+                    <li><strong>Uso:</strong> Ideal para regalos, tomar apuntes o como un detalle único en el consultorio.</li>
+                </ul>
+            </section>
+        </div>
+    </main>
+
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-column"><img src="images/logo.jpeg" alt="Logo de enfermerArt" class="footer-logo"><p class="footer-description">Creamos diseños llenos de color y alegría para celebrar la increíble vocación de la enfermería.</p></div>
+                <div class="footer-column"><h3 class="footer-heading">Navegación</h3><ul class="footer-links"><li><a href="tienda.html">Tienda</a></li><li><a href="faq.html">Preguntas Frecuentes</a></li><li><a href="#">Envíos y Devoluciones</a></li><li><a href="contacto.html">Contacto</a></li></ul></div>
+                <div class="footer-column"><h3 class="footer-heading">Síguenos</h3><div class="social-links"><a href="#" aria-label="Instagram"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg></a><a href="#" aria-label="Facebook"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg></a><a href="#" aria-label="TikTok"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16.5 6.5a4.5 4.5 0 1 1-9 0 4.5 4.5 0 0 1 9 0z M7.5 13.5v6M16.5 13.5v6M12 2v4.5"></path></svg></a></div></div>
+            </div>
+            <div class="footer-bottom"><p>© 2024 enfermerArt. Todos los derechos reservados.</p><p><a href="#">Política de Privacidad</a> | <a href="#">Términos de Servicio</a></p></div>
+        </div>
+    </footer>
+
+        <!-- ======================================= -->
+    <!-- ===      OVERLAY DE BÚSQUEDA        === -->
+    <!-- ======================================= -->
+    <div class="search-overlay" id="search-overlay">
+        <div class="search-overlay__content">
+            <button class="search-overlay__close" id="search-close-btn" aria-label="Cerrar búsqueda">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" /></svg>
+            </button>
+            <div class="search-overlay__header">
+                <h2>Busca tu producto ideal</h2>
+                <div class="search-bar">
+                    <input type="text" id="search-input" placeholder="Ej: Lapicero Hueso...">
+                    <svg class="search-bar__icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-5.197-5.197m0 0A7.5 7.5 0 105.196 5.196a7.5 7.5 0 0010.607 10.607z"></path></svg>
+                </div>
+            </div>
+            <div class="search-overlay__results" id="search-results-container">
+                <!-- Los resultados de la búsqueda aparecerán aquí -->
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js" defer></script>
+</body>
+</html>

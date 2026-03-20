@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Comunidad - EnfermerArt</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Inter:wght@400;600;700&family=Outfit:wght@500;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/main.css">
+    <style>
+        .quote-card {
+            background-color: var(--color-primary-light);
+            padding: 2rem;
+            border-radius: var(--radius-lg);
+            text-align: center;
+            font-family: var(--font-accent);
+            font-size: 1.5rem;
+            color: var(--color-primary-dark);
+        }
+
+        .gallery-grid {
+            columns: 2;
+            column-gap: 1rem;
+        }
+
+        @media (min-width: 768px) {
+            .gallery-grid {
+                columns: 3;
+            }
+        }
+
+        .gallery-item {
+            break-inside: avoid;
+            margin-bottom: 1rem;
+            border-radius: var(--radius-md);
+            overflow: hidden;
+        }
+    </style>
+</head>
+
+<body>
+    <div id="header-placeholder"></div>
+
+    <main class="section">
+        <div class="container text-center">
+            <h1 style="margin-bottom: 1rem;">Nuestra <span class="text-secondary">Comunidad</span></h1>
+            <p style="max-width: 600px; margin: 0 auto 3rem auto;">
+                Un espacio dedicado a la inspiración, el humor y el orgullo de ser enfermero/a.
+            </p>
+
+            <!-- Quotes / Inspiration -->
+            <div class="grid" style="grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); margin-bottom: 4rem;">
+                <div class="quote-card">
+                    "La enfermería es el arte de cuidar con el corazón."
+                </div>
+                <div class="quote-card"
+                    style="background-color: var(--color-secondary-light); color: var(--color-secondary-dark);">
+                    "No todos los héroes llevan capa, algunos llevan pijama quirúrgica."
+                </div>
+            </div>
+
+            <!-- Visual Gallery mockup -->
+            <h2 style="margin-bottom: 2rem;">Momentos #EnfermerArt</h2>
+            <div class="gallery-grid">
+                <div class="gallery-item"><img src="images/lapicero_hueso_1.jpg" alt="Momento 1"></div>
+                <div class="gallery-item"><img src="images/GDE001.jpg" alt="Momento 2"></div>
+                <div class="gallery-item"><img src="images/lapicero_jeringa_1.png" alt="Momento 3"></div>
+                <!-- Placeholders for more images -->
+                <div class="gallery-item"
+                    style="background: #eee; height: 200px; display: flex; align-items: center; justify-content: center;">
+                    Foto Cliente</div>
+                <div class="gallery-item"
+                    style="background: #eee; height: 150px; display: flex; align-items: center; justify-content: center;">
+                    Foto Turno</div>
+            </div>
+
+            <div style="margin-top: 3rem;">
+                <p>¿Quieres aparecer aquí? Etiquétanos en Instagram <strong>@enfermerart</strong></p>
+                <a href="#" class="btn btn-secondary" style="margin-top: 1rem;">Ver Instagram</a>
+            </div>
+
+        </div>
+    </main>
+
+    <div id="footer-placeholder"></div>
+    <script src="js/components.js"></script>
+    <script src="js/app.js"></script>
+</body>
+
+</html>

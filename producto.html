@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Detalle del Producto - EnfermerArt</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Inter:wght@400;600;700&family=Outfit:wght@500;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/main.css">
+</head>
+
+<body>
+    <div id="header-placeholder"></div>
+
+    <main class="section">
+        <div class="container" id="product-detail-container">
+            <!-- Loading State -->
+            <div class="text-center" style="padding: 5rem;">
+                <p>Cargando producto...</p>
+            </div>
+        </div>
+    </main>
+
+    <div id="footer-placeholder"></div>
+
+    <!-- Scripts -->
+    <script src="js/products.js"></script> <!-- Load Data First -->
+    <script src="js/components.js"></script>
+    <script src="js/app.js"></script>
+    <script>
+        // Inline script to handle specific product loading logic
+        // (Moved logic to app.js or here? Keeping here for simplicity of access to products variable immediately)
+        document.addEventListener('DOMContentLoaded', () => {
+            const params = new URLSearchParams(window.location.search);
+            const productId = params.get('id');
+            const container = document.getElementById('product-detail-container');
+
+            // Check if 'products' is available (loaded from products.js)
+            const productList = (typeof products !== 'undefined') ? products : [];
+            const product = productList.find(p => p.id === productId);
+
+            if (product) {
+                document.title = `${product.name} - EnfermerArt`;
+                container.innerHTML = `
+                    <div class="grid" style="grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 3rem; align-items: start;">
+                        <!-- Gallery -->
+                        <div>
+                            <img src="${product.image}" alt="${product.name}" style="border-radius: var(--radius-lg); width: 100%; box-shadow: var(--shadow-md);">
+                        </div>
+                        
+                        <!-- Info -->
+                        <div>
+                            <span class="text-secondary" style="font-weight: 600; text-transform: uppercase; font-size: 0.9rem;">${product.category || 'Producto'}</span>
+                            <h1 style="margin-bottom: 1rem; font-size: 2.5rem;">${product.name}</h1>
+                            <p style="font-size: 2rem; color: var(--color-primary); font-weight: 700; margin-bottom: 2rem;">${product.priceStr}</p>
+                            
+                            <p style="margin-bottom: 2rem; color: var(--color-text-light); line-height: 1.8;">
+                                ${product.description || 'Descripción no disponible.'}
+                            </p>
+                            
+                            <div class="flex items-center" style="gap: 1rem; margin-bottom: 2rem;">
+                                <input type="number" value="1" min="1" style="width: 60px; padding: 0.8rem; border: 1px solid var(--color-border); border-radius: var(--radius-md); text-align: center;">
+                                <button class="btn btn-primary add-to-cart-btn" data-id="${product.id}" data-name="${product.name}" data-price="${product.priceStr}" style="flex-grow: 1;">
+                                    Añadir al Carrito
+                                </button>
+                            </div>
+
+                            <div style="border-top: 1px solid var(--color-border); padding-top: 1rem;">
+                                <p style="font-size: 0.9rem; color: var(--color-text-light);">
+                                    🚚 Envíos a todo el país<br>
+                                    🔒 Compra 100% segura
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                `;
+            } else {
+                container.innerHTML = `
+                    <div class="text-center" style="padding: 5rem;">
+                        <h2>Producto no encontrado</h2>
+                        <a href="tienda.html" class="btn btn-primary" style="margin-top: 1rem;">Volver a la tienda</a>
+                    </div>
+                `;
+            }
+        });
+    </script>
+</body>
+
+</html>
